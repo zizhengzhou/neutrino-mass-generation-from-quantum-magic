@@ -1,0 +1,420 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.15cm]{geometry}
+\usepackage{amsmath,amssymb,bm,mathtools}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black}
+\captionsetup{font=small}
+\setlength{\parindent}{1.6em}
+\setlength{\parskip}{0.18em}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\MNL}{\mathcal M_{\mathrm{NL}}}
+
+\title{Stabilizer R\'enyi Entropy and Non-Local Magic\\
+in Three-Flavor Neutrino Oscillations\\
+\large A numerical study of two definitions of magic production}
+\author{}
+\date{July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Liu, Low, and Yin studied the magic produced from stabilizer initial states in Standard Model M\o ller scattering and found that the experimentally measured weak mixing angle lies close to the unique minimum of the averaged magic production. We apply the same line of inquiry to three-flavor neutrino oscillations using two definitions. First, the three flavor states are treated as a single qutrit, and the second-order stabilizer R\'enyi entropy (SRE) generated from all 12 qutrit stabilizer states is evaluated in a fixed qutrit Pauli frame. A strict reproduction of the original numerical setup places the normal-ordering (NO) input angles near a high-magic structure. Second, the single-neutrino state is embedded into the one-excitation sector of three flavor occupation modes, and the non-local nonstabilizerness of Qian and Wang is used. This quantity depends only on oscillation probabilities and is therefore invariant under flavor rephasing. A four-parameter scan shows that the NO input point is closer in mixing-angle coordinates to a family of local maxima than the inverted-ordering (IO) input point. These maxima are not global, and the landscape contains many extremum families. The result is a numerical observation to be tested with oscillation likelihoods; by itself it neither determines the mass ordering nor establishes that the measured parameters are selected by a magic extremum.
+\end{abstract}
+
+\section{Motivation}
+
+Magic, or nonstabilizerness, quantifies quantum computational resources beyond the stabilizer formalism. Clifford circuits may generate highly entangled states while remaining efficiently classically simulable; universal quantum computation additionally requires non-Clifford operations or magic states. Stabilizer R\'enyi entropy is a pure-state magic measure that is convenient for both analytic and numerical calculations\cite{LeoneSRE,WangLi}.
+
+Liu, Low, and Yin\cite{LiuLowYin} investigated magic production in Standard Model charged-lepton $2\to2$ scattering. They used all 60 two-qubit stabilizer states as incoming spin states, evaluated the second-order SRE of the normalized outgoing state, and averaged over the initial states and scattering angle. For the threshold-free M\o ller process $e^-e^-\to e^-e^-$ at $\sqrt{s}=m_Z$, the averaged magic production has a unique minimum at
+\begin{equation}
+ s_W^2(m_Z)=0.2317,
+\end{equation}
+in sub-percent agreement with the measured $\overline{\mathrm{MS}}$ value $0.23129\pm0.00004$. They interpreted this observation as suggesting that the electroweak sector may tend to produce minimal quantum resources from the computational viewpoint.
+
+That observation is specific to a scattering process, a stabilizer input ensemble, a computational basis, an averaging prescription, and a scanned parameter. It is not a theorem that every Standard Model parameter must minimize magic. Neutrino oscillations provide a distinct test: the PMNS parameters rotate the flavor and mass bases, while propagation phases generate observable flavor transitions. We first implement a direct qutrit construction and then formulate a flavor-rephasing-invariant non-local construction.
+
+\section{Three-flavor vacuum oscillations}
+
+Flavor and mass eigenstates are related by
+\begin{equation}
+ |\nu_\alpha\rangle=\sum_{i=1}^{3}U_{\alpha i}^{*}|\nu_i\rangle,
+ \qquad \alpha=e,\mu,\tau.
+\end{equation}
+After removing an overall phase, the vacuum evolution operator at fixed energy $E$ is
+\begin{equation}
+ S(L;\Theta)=U(\Theta)
+ \operatorname{diag}\!\left(1,e^{-\ii\Delta_{21}},e^{-\ii\Delta_{31}}\right)
+ U^{\dagger}(\Theta),
+ \label{eq:evolution}
+\end{equation}
+where
+\begin{equation}
+ \Delta_{i1}=\frac{\Delta m_{i1}^{2}L}{2E}
+ =2.534\,\frac{\Delta m_{i1}^{2}(\mathrm{eV}^{2})L(\mathrm{km})}{E(\mathrm{GeV})}.
+ \label{eq:phase}
+\end{equation}
+The coefficient $1.267$ commonly appearing in $\sin^2(1.267\Delta m^2L/E)$ is the half-phase coefficient in the probability. The amplitude exponent requires $2\times1.267$.
+
+In the PDG convention, $\Theta=(\theta_{12},\theta_{13},\theta_{23},\delta_{\rm CP})$, with $s_{ij}=\sin\theta_{ij}$ and $c_{ij}=\cos\theta_{ij}$,
+\begin{equation}
+U=\begin{pmatrix}
+c_{12}c_{13}&s_{12}c_{13}&s_{13}e^{-\ii\delta}\cr
+-s_{12}c_{23}-c_{12}s_{23}s_{13}e^{\ii\delta}&
+c_{12}c_{23}-s_{12}s_{23}s_{13}e^{\ii\delta}&s_{23}c_{13}\cr
+s_{12}s_{23}-c_{12}c_{23}s_{13}e^{\ii\delta}&
+-c_{12}s_{23}-s_{12}c_{23}s_{13}e^{\ii\delta}&c_{23}c_{13}
+\end{pmatrix}.
+\label{eq:pmns}
+\end{equation}
+We retain the approximate inputs used in the original program:
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Ordering & $\Delta m_{21}^{2}$ & $\Delta m_{31}^{2}$ & $\theta_{12}$ & $\theta_{13}$ & $\theta_{23}$ & $\delta_{\rm CP}$\\
+\midrule
+NO & $7.42\times10^{-5}$ & $+2.515\times10^{-3}$ & $33.41^\circ$ & $8.58^\circ$ & $49.10^\circ$ & $197^\circ$\\
+IO & $7.42\times10^{-5}$ & $-2.490\times10^{-3}$ & $33.41^\circ$ & $8.58^\circ$ & $49.10^\circ$ & $286^\circ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The mass-squared differences are in $\mathrm{eV}^2$. Using the same three mixing angles for NO and IO is only an approximate input choice and does not replace ordering-specific global-fit likelihoods.
+
+\section{Construction I: SRE in a fixed qutrit Pauli frame}
+
+\subsection{Qutrit Pauli operators and stabilizer inputs}
+
+We identify $(|\nu_e\rangle,|\nu_\mu\rangle,|\nu_\tau\rangle)$ with the qutrit computational basis $(|0\rangle,|1\rangle,|2\rangle)$. For $\omega=e^{2\pi\ii/3}$, define
+\begin{equation}
+ X|j\rangle=|j+1\!\!\pmod 3\rangle,
+ \qquad Z|j\rangle=\omega^j|j\rangle.
+\end{equation}
+The phase-free one-qutrit Pauli set is
+\begin{equation}
+ \mathcal P_1^{(3)}=\{X^aZ^b\,|\,a,b=0,1,2\},
+ \qquad |\mathcal P_1^{(3)}|=9.
+\end{equation}
+The 12 one-qutrit stabilizer states form four mutually unbiased bases and may be chosen as the eigenstates of $Z$, $X$, $XZ$, and $XZ^2$. Their set is denoted by $\mathrm{STAB}_1^{(3)}$.
+
+For a normalized pure qutrit state $|\psi\rangle$, the program evaluates
+\begin{equation}
+ M_2^{(3)}(|\psi\rangle)
+ =-\log_3\!\left[
+ \frac{1}{3}\sum_{P\in\mathcal P_1^{(3)}}
+ |\langle\psi|P|\psi\rangle|^4\right].
+ \label{eq:qutrit-sre}
+\end{equation}
+For a stabilizer state, three mutually commuting Pauli operators have expectation values of unit modulus while the remaining expectations vanish. The quantity in brackets is then unity, so $M_2^{(3)}=0$.
+
+\subsection{Averaged magic production under propagation}
+
+For a stabilizer input $|s\rangle$, the propagated state is
+\begin{equation}
+ |\psi_s(L;\Theta)\rangle=S(L;\Theta)|s\rangle.
+\end{equation}
+The fixed-baseline average magic-generating power is
+\begin{equation}
+ \mathcal G_2(L;\Theta)
+ =\frac{1}{12}\sum_{|s\rangle\in\mathrm{STAB}_1^{(3)}}
+ M_2^{(3)}\!\left(S(L;\Theta)|s\rangle\right).
+\end{equation}
+We subsequently average uniformly over a finite propagation interval,
+\begin{equation}
+ \overline{\mathcal G}_2(\Theta)
+ =\frac{1}{L_{\max}}\int_0^{L_{\max}}\mathcal G_2(L;\Theta)\,\mathrm dL.
+ \label{eq:qutrit-average}
+\end{equation}
+On an equally spaced numerical grid $L_n$, the implemented quantity is
+\begin{equation}
+ \overline{\mathcal G}_2^{(N_L)}(\Theta)
+ =\frac{1}{12N_L}\sum_{s=1}^{12}\sum_{n=1}^{N_L}
+ M_2^{(3)}\!\left(S(L_n;\Theta)|s\rangle\right).
+ \label{eq:qutrit-discrete}
+\end{equation}
+This follows the logic of producing magic from zero-magic stabilizer inputs and averaging the result, as in Ref.~\cite{LiuLowYin}, but the physical process, Hilbert-space dimension, and scanned parameters differ.
+
+\subsection{Numerical setup and two-dimensional slices}
+
+To reproduce the original program exactly, this subsection uses $E=1~\mathrm{GeV}$, $L_{\max}=2\times10^5~\mathrm{km}$, $N_L=1200$, and the original amplitude coefficient $1.27$. For NO, $\delta_{\rm CP}=197^\circ$ is fixed and the bounds are $0\le\theta_{12}\le45^\circ$ and $0\le\theta_{13},\theta_{23}\le90^\circ$. For IO, $\delta_{\rm CP}=286^\circ$ is fixed and the original program uses $[0,90^\circ]$ for all three angles. Differential evolution is followed by local refinement.
+
+Given a numerical maximizer $\Theta_\star$, a two-dimensional slice is
+\begin{equation}
+ F_{ij}(\theta_i,\theta_j)
+ =\overline{\mathcal G}_2(\theta_i,\theta_j,\Theta_{\star,k}),
+ \qquad k\ne i,j.
+ \label{eq:qutrit-slice}
+\end{equation}
+Thus, the unshown angle is fixed at its optimized value. A red cross in such a plot marks the projection of the experimental mixing angles onto the displayed coordinate plane. Since the unshown angle is not fixed at its experimental value, the red cross is not the value of the full experimental triplet on that slice.
+
+\subsection{Numerical results}
+
+The strict reproduction gives
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & Numerical maximum $(\theta_{12},\theta_{13},\theta_{23})$ & $\overline{\mathcal G}_{2,\max}$ & Input value\\
+\midrule
+NO & $(35.526^\circ,12.280^\circ,54.455^\circ)$ & 0.467171 & 0.461736\\
+IO & $(16.431^\circ,17.707^\circ,20.917^\circ)$ & 0.468455 & 0.459353\\
+\bottomrule
+\end{tabular}
+\end{center}
+The NO and IO input values are $98.84\%$ and $98.06\%$ of the listed maxima, respectively. These ratios do not measure distance in parameter space. The two-dimensional landscapes show that the NO input angles are substantially closer in coordinate space to the listed high-value structure, whereas the highest IO maximum found in this setup lies in a distant region.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/original_qutrit_sre_heatmaps.png}
+\caption{Two-dimensional slices of the ordinary qutrit SRE. The top row is NO and the bottom row is IO. From left to right, the displayed planes are $(\theta_{12},\theta_{13})$, $(\theta_{12},\theta_{23})$, and $(\theta_{13},\theta_{23})$; the third angle is fixed at the corresponding numerical maximum. Cyan stars denote the maxima and red crosses denote the projections of the experimental mixing angles. Each panel uses an independent color scale.}
+\label{fig:qutrit-maps}
+\end{figure}
+
+Equation~\eqref{eq:phase} requires the physical amplitude coefficient $2\times1.267$. With this correction and $N_L=2401$, one obtains
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & Maximum $(\theta_{12},\theta_{13},\theta_{23})$ & Maximum value & Input value\\
+\midrule
+NO & $(35.540^\circ,12.215^\circ,54.416^\circ)$ & 0.467411 & 0.462097\\
+IO & $(16.431^\circ,17.686^\circ,20.896^\circ)$ & 0.468694 & 0.459732\\
+\bottomrule
+\end{tabular}
+\end{center}
+The extremum locations shift only slightly. Doubling the amplitude phase is equivalent to doubling the $L$ interval; sufficiently long and well-sampled intervals approach the same phase-torus average. Nevertheless, the phase convention and finite interval must be stated for an exact numerical comparison.
+
+\subsection{Limitation from flavor rephasing}
+
+The flavor basis admits the unphysical rephasing
+\begin{equation}
+ |\nu_\alpha\rangle\longrightarrow e^{\ii\phi_\alpha}|\nu_\alpha\rangle,
+ \qquad D_f=\operatorname{diag}(e^{\ii\phi_e},e^{\ii\phi_\mu},e^{\ii\phi_\tau}),
+\end{equation}
+under which
+\begin{equation}
+ S\longrightarrow S'=D_fSD_f^\dagger.
+ \label{eq:rephase-s}
+\end{equation}
+All oscillation probabilities $|S_{\alpha\beta}|^2$ remain unchanged. If the qutrit Pauli operators and stabilizer frame are held fixed, however, the output state is effectively acted on by $D_f$. SRE is invariant under Clifford transformations, while a generic continuous diagonal matrix $D_f$ is not a qutrit Clifford operation. In general,
+\begin{equation}
+ M_2^{(3)}(D_f|\psi\rangle)\ne M_2^{(3)}(|\psi\rangle).
+\end{equation}
+Co-transforming the Pauli/stabilizer frame would restore equality; the original construction instead keeps that frame fixed and therefore measures computational magic in a specified convention. Figure~\ref{fig:qutrit-maps} is a valid numerical landscape in that convention, but it is not directly a flavor-rephasing-invariant observable.
+
+\section{Construction II: flavor-mode non-local magic}
+
+\subsection{One-excitation embedding and Schmidt decomposition}
+
+For an initial flavor $\beta$, the propagated state is
+\begin{equation}
+ |\psi_\beta(L)\rangle
+ =\sum_{\alpha=e,\mu,\tau}S_{\alpha\beta}(L)|\nu_\alpha\rangle.
+\end{equation}
+Viewing the three flavors as occupation modes embeds the state into the one-excitation sector,
+\begin{equation}
+ |\psi_\beta(L)\rangle
+ =S_{e\beta}|100\rangle+S_{\mu\beta}|010\rangle+S_{\tau\beta}|001\rangle.
+ \label{eq:mode-state}
+\end{equation}
+For the bipartition $\alpha\,|\,\overline\alpha$, define
+\begin{equation}
+ p_{\alpha\beta}=|S_{\alpha\beta}|^2
+ =P(\nu_\beta\to\nu_\alpha).
+\end{equation}
+Writing the normalized one-excitation state of the other two modes as $|\chi_{\alpha\beta}\rangle$, Eq.~\eqref{eq:mode-state} becomes
+\begin{equation}
+ |\psi_\beta\rangle
+ =\sqrt{p_{\alpha\beta}}e^{\ii\varphi}|1\rangle_\alpha|0\rangle_{\bar\alpha}
+ +\sqrt{1-p_{\alpha\beta}}|0\rangle_\alpha|\chi_{\alpha\beta}\rangle_{\bar\alpha}.
+\end{equation}
+The two terms are orthogonal on both sides, so the Schmidt weights are exactly $p_{\alpha\beta}$ and $1-p_{\alpha\beta}$. Local unitaries remove $\varphi$ and rotate $|\chi\rangle$ to a fixed basis state, producing the equivalent two-qubit Schmidt representative
+\begin{equation}
+ |\psi_p\rangle=\sqrt p|00\rangle+\sqrt{1-p}|11\rangle.
+ \label{eq:schmidt-state}
+\end{equation}
+
+\subsection{Explicit derivation of the Qian--Wang expression}
+
+Qian and Wang\cite{QianWang} define pure-state non-local nonstabilizerness by minimizing nonstabilizerness over the local-unitary orbit. For a two-qubit pure state, the resulting quantity depends only on the Schmidt coefficients and can be evaluated on Eq.~\eqref{eq:schmidt-state}. Define
+\begin{equation}
+ z=2p-1,qquad c=2\sqrt{p(1-p)}.
+\end{equation}
+The nonzero Pauli expectation values are
+\begin{align}
+ \langle II\rangle&=\langle ZZ\rangle=1,\cr
+ \langle ZI\rangle&=\langle IZ\rangle=z,\cr
+ \langle XX\rangle&=c,qquad \langle YY\rangle=-c.
+\end{align}
+Consequently, the Pauli fourth moment entering the second-order two-qubit SRE is
+\begin{align}
+ \frac14\sum_{P\in\mathcal P_2}|\langle P\rangle|^4
+ &=\frac14\left(2+2z^4+2c^4\right)\cr
+ &=1+4p(p-1)(1-2p)^2.
+\end{align}
+Using the natural logarithm, the non-local SRE employed here is therefore
+\begin{equation}
+ \boxed{\MNL(p)
+ =-\ln\!\left[1+4p(p-1)(1-2p)^2\right].}
+ \label{eq:qian-wang}
+\end{equation}
+Changing the logarithm base rescales the measure but does not move any extrema. Equation~\eqref{eq:qian-wang} vanishes at $p=0,1/2,1$: both product states and the maximally entangled Bell state admit stabilizer representatives. Its maximum is $\ln(4/3)$ at
+\begin{equation}
+ p=\frac12\left(1\pm\frac{1}{\sqrt2}\right).
+\end{equation}
+
+\subsection{Three-flavor average and rephasing invariance}
+
+Averaging over the three initial flavors, the three mode cuts, and the propagation interval gives
+\begin{equation}
+ \overline{\MNL}_{\rm mode}(\Theta)
+ =\frac1{9L_{\max}}\sum_{\alpha,\beta}
+ \int_0^{L_{\max}}
+ \MNL\!\left(|S_{\alpha\beta}(L;\Theta)|^2\right)\,\mathrm dL.
+ \label{eq:mode-average}
+\end{equation}
+The discrete implementation is
+\begin{equation}
+ \overline{\MNL}_{\rm mode}^{(N_L)}
+ =\frac1{9N_L}\sum_{\alpha,\beta,n}
+ \MNL(P_{\beta\to\alpha}(L_n)).
+\end{equation}
+Under Eq.~\eqref{eq:rephase-s}, $S'_{\alpha\beta}=e^{\ii(\phi_\alpha-\phi_\beta)}S_{\alpha\beta}$, and hence
+\begin{equation}
+ |S'_{\alpha\beta}|^2=|S_{\alpha\beta}|^2,
+ \qquad \overline{\MNL}'_{\rm mode}=\overline{\MNL}_{\rm mode}.
+\end{equation}
+Here ``basis independent'' means invariant under flavor rephasing and under local unitaries on the two sides of a fixed flavor-mode partition. It does not mean invariance under an arbitrary global $U(3)$ flavor rotation. Flavor labels are operationally distinguished by charged-current weak interactions, so fixing this partition has a physical interpretation.
+
+\section{Numerical results for the non-local construction}
+
+\subsection{Scan setup and extremum criterion}
+
+This section uses the physical phase coefficient $2\times1.267$, $E=1~\mathrm{GeV}$, and $L_{\max}=2\times10^5~\mathrm{km}$. The search domain is
+\begin{equation}
+ 0\le\theta_{12},\theta_{13},\theta_{23}\le90^\circ,
+ \qquad 0\le\delta_{\rm CP}<360^\circ.
+\end{equation}
+The discovery stage uses 1201 baseline points and 1031 Sobol/motivated starts for each optimization direction. Candidates are refined with 4801 points and tested by finite differences and random perturbations on multiple scales. The resulting catalogue contains repeatedly found numerical extremum families but is not an analytic completeness proof.
+
+Using ordinary Euclidean distance in the three mixing angles, the local maxima nearest to the input angles are
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & Input value & Local maximum $(\theta_{12},\theta_{13},\theta_{23},\delta)$ & Angular distance\\
+\midrule
+NO & 0.153484 & $(35.913^\circ,11.954^\circ,54.120^\circ,180.000^\circ)$; 0.159951 & $6.546^\circ$\\
+IO & 0.144793 & $(35.913^\circ,11.954^\circ,35.881^\circ,0.000^\circ)$; 0.159944 & $13.870^\circ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Including the periodic $\delta_{\rm CP}$ distance with equal weight changes the nearest maximum. Thus, ``nearest'' is not a coordinate-independent statistical statement; a rigorous comparison requires the experimental covariance matrix or full likelihood.
+
+The highest maxima found in the multistart catalogue are approximately
+\begin{align}
+ \mathrm{NO}:&\ (11.212^\circ,13.629^\circ,78.796^\circ,180.007^\circ),
+ &\overline{\MNL}_{\rm mode}&=0.201285,\cr
+ \mathrm{IO}:&\ (13.884^\circ,10.885^\circ,76.117^\circ,360.000^\circ),
+ &\overline{\MNL}_{\rm mode}&=0.201293.
+\end{align}
+The maxima near the experimental mixing angles are therefore local, not global. An analytic global minimum is zero: at a no-mixing point, all transition probabilities are 0 or 1.
+
+\subsection{Full two-dimensional slices}
+
+For each ordering, Fig.~\ref{fig:mode-full} fixes the unshown parameters at the local maximum listed above and scans the three angle planes. Cyan plus signs denote the four-dimensional local maximum, while green triangles denote the highest grid point in the full $0^\circ$--$90^\circ$ two-dimensional slice. Their disagreement is expected because higher disconnected extrema occur elsewhere in the landscape. Red crosses mark projections of the experimental mixing angles, not the value of the full experimental quadruplet on the displayed slice.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/mode_nonlocal_angle_heatmaps.png}
+\caption{Full two-dimensional slices of flavor-mode non-local magic. The top row is NO and the bottom row is IO. Cyan plus signs are verified four-dimensional local maxima, green upward triangles are the global maxima on the displayed grid, yellow downward triangles are slice minima, and red crosses are projections of the experimental mixing angles. Each title gives the fixed third angle and $\delta_{\rm CP}$.}
+\label{fig:mode-full}
+\end{figure}
+
+\subsection{Focused views containing the experimental projections}
+
+The full-range figure uses a shared color scale, so local curvature around a value of $0.15995$ is visually compressed by higher peaks near $0.20$. Figure~\ref{fig:mode-zoom} uses an independent local color scale in every panel and expands each window to include both the local maximum and the experimental projection. In all three NO angle planes, the grid maximum is the appropriate projection of $(35.9128^\circ,11.9541^\circ,54.1197^\circ)$. The four finite-difference Hessian eigenvalues at this point are negative, and random neighboring perturbations lower the objective. These checks establish local maximality without implying global maximality.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/mode_nonlocal_local_maximum_zooms.png}
+\caption{Focused two-dimensional views around the verified four-dimensional local maxima. Cyan plus signs denote the local maxima and red crosses denote projections of the experimental mixing angles. Each panel uses an independent color scale. Some IO windows are enlarged because the experimental projection lies far from the local maximum.}
+\label{fig:mode-zoom}
+\end{figure}
+
+The full extremum catalogue is shown in Fig.~\ref{fig:catalogue}. At the present numerical resolution it contains 23 local-minimum and 23 local-maximum families for NO, and 19 local-minimum and 21 local-maximum families for IO. Boundary degeneracies, flat $\delta$ directions, and PMNS parameter symmetries generate coordinate copies; these counts must not be interpreted as equal numbers of independent physical mechanisms.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{note_outputs/mode_nonlocal_extrema_catalogue.png}
+\caption{Projections of numerical extremum families found by the multistart search. Circles are local minima, triangles are local maxima, and color gives the objective value. Red stars are the experimental inputs; the yellow cross and cyan plus mark the minimum and maximum nearest in mixing-angle distance. Proximity in a two-dimensional projection is not proximity in the full parameter space.}
+\label{fig:catalogue}
+\end{figure}
+
+\section{Comparison and interpretation}
+
+Both constructions identify a high-value structure near $(\theta_{12},\theta_{13},\theta_{23})\simeq(36^\circ,12^\circ,54^\circ)$ for NO, while the input angles are $(33.41^\circ,8.58^\circ,49.10^\circ)$. This repeated structure merits further investigation. The two quantities nevertheless have different physical meanings:
+\begin{enumerate}[leftmargin=2.3em]
+\item Ordinary qutrit SRE measures magic-generating power in a fixed flavor computational frame and is sensitive to generic flavor rephasing.
+\item Flavor-mode non-local magic measures nonstabilizerness across a flavor-mode bipartition that cannot be removed by local unitaries. It is constructed from oscillation probabilities and is flavor-rephasing invariant.
+\item The M\o ller result of Ref.~\cite{LiuLowYin} is a magic minimum as a function of $s_W^2$, whereas the structure near the NO input angles is a local maximum. No general resource-theoretic principle fixes the same extremum direction for different processes and parameters.
+\end{enumerate}
+
+The present figures do not establish that NO is more natural or that the PMNS parameters are determined by magic:
+\begin{enumerate}[leftmargin=2.3em]
+\item The inputs do not include ordering-specific best fits, parameter correlations, or experimental uncertainty surfaces. Euclidean angular distance is not a statistical significance.
+\item The non-local landscape contains many extrema and therefore a substantial look-elsewhere effect. A random PMNS/Haar baseline is needed to calibrate the probability that an arbitrary point lies near some extremum.
+\item Long-baseline vacuum averaging is weakly sensitive to the sign of $\Delta m_{31}^2$ itself. Part of the NO--IO difference follows from the different input values of $\delta_{\rm CP}$.
+\item A uniform $L$ average is not an experimental event distribution. A realistic analysis requires energy spectra, baseline distributions, matter effects, and detector weights.
+\end{enumerate}
+
+A likelihood-compatible extremality statistic can be defined by
+\begin{equation}
+ \Delta\chi^2_{\rm ext}(O)
+ =\min_{\Theta_\star\in\mathcal E_O}
+ \Delta\chi^2_O(\Theta_\star),
+\end{equation}
+where $\mathcal E_O$ is the set of verified extrema for ordering $O$. Only a robust NO--IO difference in this statistic, calibrated against random baselines, would support a discussion of ordering preference.
+
+\section{Conclusions}
+
+The ordinary qutrit SRE reproduces the numerical observation that the NO input mixing angles lie near a high-magic region. Because this quantity depends on a fixed qutrit Pauli frame, it is not a flavor-rephasing-invariant observable. The flavor-mode non-local construction removes this convention dependence and also identifies a family of local maxima near the NO input angles. Focused heat maps and Hessian/neighborhood tests confirm local maximality, but the peak is neither prominent across the full parameter space nor globally maximal. The most defensible current conclusion is that the NO input angles are numerically close to local high-value structures in two distinct magic constructions. Establishing whether this proximity has statistical or physical significance requires full oscillation likelihoods, matter effects, realistic averaging, and random-baseline calibration.
+
+\section*{Reproducibility files}
+\begin{itemize}[leftmargin=2.2em]
+\item \texttt{neutrino\_magic\_check.py}: ordinary qutrit SRE;
+\item \texttt{neutrino\_mode\_nonlocal\_scan.py}: flavor-mode non-local magic;
+\item \texttt{enumerate\_mode\_nonlocal\_extrema.py}: four-dimensional extremum catalogue;
+\item \texttt{plot\_mode\_nonlocal\_note\_figures.py}: figures used in this note;
+\item \texttt{note\_outputs/original\_qutrit\_sre\_results.json}: qutrit results;
+\item \texttt{note\_outputs/mode\_nonlocal\_extrema.json}: non-local extremum results.
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{LiuLowYin}
+Q. Liu, I. Low, and Z. Yin,
+``A Quantum Computational Determination of the Weak Mixing Angle in the Standard Model,''
+arXiv:2509.18251 (2025).
+
+\bibitem{LeoneSRE}
+L. Leone, S. F. E. Oliviero, and A. Hamma,
+``Stabilizer R\'enyi Entropy,''
+Phys. Rev. Lett. \textbf{128}, 050402 (2022), arXiv:2106.12587.
+
+\bibitem{WangLi}
+Y. Wang and Y. Li,
+``Stabilizer R\'enyi entropy on qudits,''
+Quantum Inf. Process. \textbf{22}, 444 (2023),
+doi:10.1007/s11128-023-04186-9.
+
+\bibitem{QianWang}
+D. Qian and J. Wang,
+``Quantum Non-Local Nonstabilizerness,''
+Phys. Rev. A \textbf{111}, 052443 (2025), arXiv:2502.06393.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,134 @@
+[
+  {
+    "ordering": "NO",
+    "coordinates": [
+      0,
+      1
+    ],
+    "anchor_coordinates_deg": [
+      35.91283580118958,
+      11.954074773581846
+    ],
+    "grid_maximum_coordinates_deg": [
+      35.91283580118958,
+      11.954074773581844
+    ],
+    "coordinate_offset_deg": [
+      0.0,
+      -1.7763568394002505e-15
+    ],
+    "anchor_value": 0.15995055710596262,
+    "grid_maximum_value": 0.15995055710596262,
+    "minimum_drop_within_window": 0.007322252352463671
+  },
+  {
+    "ordering": "NO",
+    "coordinates": [
+      0,
+      2
+    ],
+    "anchor_coordinates_deg": [
+      35.91283580118958,
+      54.119727842432894
+    ],
+    "grid_maximum_coordinates_deg": [
+      35.91283580118958,
+      54.119727842432894
+    ],
+    "coordinate_offset_deg": [
+      0.0,
+      0.0
+    ],
+    "anchor_value": 0.15995055710596262,
+    "grid_maximum_value": 0.15995055710596262,
+    "minimum_drop_within_window": 0.009814897910105563
+  },
+  {
+    "ordering": "NO",
+    "coordinates": [
+      1,
+      2
+    ],
+    "anchor_coordinates_deg": [
+      11.954074773581846,
+      54.119727842432894
+    ],
+    "grid_maximum_coordinates_deg": [
+      11.954074773581844,
+      54.119727842432894
+    ],
+    "coordinate_offset_deg": [
+      -1.7763568394002505e-15,
+      0.0
+    ],
+    "anchor_value": 0.15995055710596262,
+    "grid_maximum_value": 0.15995055710596262,
+    "minimum_drop_within_window": 0.010995896364508068
+  },
+  {
+    "ordering": "IO",
+    "coordinates": [
+      0,
+      1
+    ],
+    "anchor_coordinates_deg": [
+      35.91312328073601,
+      11.953962474337358
+    ],
+    "grid_maximum_coordinates_deg": [
+      35.91312328073601,
+      11.953962474337358
+    ],
+    "coordinate_offset_deg": [
+      0.0,
+      0.0
+    ],
+    "anchor_value": 0.15994407184784398,
+    "grid_maximum_value": 0.15994407184784398,
+    "minimum_drop_within_window": 0.007323977747692778
+  },
+  {
+    "ordering": "IO",
+    "coordinates": [
+      0,
+      2
+    ],
+    "anchor_coordinates_deg": [
+      35.91312328073601,
+      35.88113472553991
+    ],
+    "grid_maximum_coordinates_deg": [
+      35.91312328073601,
+      35.88113472553991
+    ],
+    "coordinate_offset_deg": [
+      0.0,
+      0.0
+    ],
+    "anchor_value": 0.15994407184784398,
+    "grid_maximum_value": 0.15994407184784398,
+    "minimum_drop_within_window": 0.011355859499335624
+  },
+  {
+    "ordering": "IO",
+    "coordinates": [
+      1,
+      2
+    ],
+    "anchor_coordinates_deg": [
+      11.953962474337358,
+      35.88113472553991
+    ],
+    "grid_maximum_coordinates_deg": [
+      11.953962474337358,
+      35.88113472553991
+    ],
+    "coordinate_offset_deg": [
+      0.0,
+      0.0
+    ],
+    "anchor_value": 0.15994407184784398,
+    "grid_maximum_value": 0.15994407184784398,
+    "minimum_drop_within_window": 0.015508961738076948
+  }
+]

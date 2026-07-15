@@ -1,0 +1,272 @@
+[
+  {
+    "ordering": "NO",
+    "experimental_angles_deg": [
+      33.41,
+      8.58,
+      49.1
+    ],
+    "experimental_magic": 0.46209706941768436,
+    "stabilizer_zero_check": -3.284347778783858e-16,
+    "gradient_per_degree": [
+      0.0003708922213041532,
+      0.0006882934664131923,
+      0.0011192408915527974
+    ],
+    "hessian_per_degree2": [
+      [
+        -0.00015301670770462292,
+        -1.4073669063474623e-06,
+        2.49993760192968e-05
+      ],
+      [
+        -1.4073669063474623e-06,
+        -5.931946427395472e-05,
+        1.911901420514894e-05
+      ],
+      [
+        2.49993760192968e-05,
+        1.911901420514894e-05,
+        -0.0001293461546314489
+      ]
+    ],
+    "hessian_eigenvalues": [
+      -0.00017006371872423882,
+      -0.00011743342494323721,
+      -5.418518294255054e-05
+    ],
+    "is_stationary_at_tolerance_1e-5_per_degree": false,
+    "local_min_from_experiment": {
+      "angles_deg": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "magic": 0.24954245401422584
+    },
+    "local_max_from_experiment": {
+      "angles_deg": [
+        35.5628740445472,
+        12.16916205540855,
+        54.43149760925318
+      ],
+      "magic": 0.4674109271185522
+    },
+    "profiles": [
+      {
+        "angle": "$\\theta_{12}$",
+        "scan_min_deg": 13.409999999999997,
+        "scan_max_deg": 35.786249999999995,
+        "scan_min_magic": 0.41471909728193723,
+        "scan_max_magic": 0.4625416014020168
+      },
+      {
+        "angle": "$\\theta_{13}$",
+        "scan_min_deg": 28.58,
+        "scan_max_deg": 13.456416666666666,
+        "scan_min_magic": 0.45199738815824975,
+        "scan_max_magic": 0.46408144782971855
+      },
+      {
+        "angle": "$\\theta_{23}$",
+        "scan_min_deg": 30.933333333333334,
+        "scan_max_deg": 54.766666666666666,
+        "scan_min_magic": 0.4443373721386911,
+        "scan_max_magic": 0.4655744587286368
+      }
+    ],
+    "convergence": [
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 200000.0,
+        "steps": 2001,
+        "magic": 0.46190585748528945
+      },
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 500000.0,
+        "steps": 5001,
+        "magic": 0.46169638824105874
+      },
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 1000000.0,
+        "steps": 10001,
+        "magic": 0.4619953134633334
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 200000.0,
+        "steps": 2001,
+        "magic": 0.4620673474345828
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 500000.0,
+        "steps": 5001,
+        "magic": 0.46197320687476895
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 1000000.0,
+        "steps": 10001,
+        "magic": 0.4620192136697534
+      }
+    ],
+    "broad_search": {
+      "disclaimer": "Best points found by differential evolution plus multistart local searches; not a proof of global optimality.",
+      "min": {
+        "angles_deg": [
+          0.0,
+          0.0,
+          90.0
+        ],
+        "magic": 0.24954245401422584
+      },
+      "max": {
+        "angles_deg": [
+          35.539770262290205,
+          12.215000317663304,
+          54.41585378226665
+        ],
+        "magic": 0.4674111245681667
+      }
+    },
+    "figure": "note_outputs\\no_experimental_profiles.png"
+  },
+  {
+    "ordering": "IO",
+    "experimental_angles_deg": [
+      33.41,
+      8.58,
+      49.1
+    ],
+    "experimental_magic": 0.45973166213694183,
+    "stabilizer_zero_check": -3.284347778783858e-16,
+    "gradient_per_degree": [
+      0.0002486387963551717,
+      0.0007354727355174395,
+      0.0003526911946011291
+    ],
+    "hessian_per_degree2": [
+      [
+        -0.00012328898577607103,
+        2.3193487536099507e-05,
+        6.931335195803355e-05
+      ],
+      [
+        2.3193487536099507e-05,
+        1.2563661422326787e-05,
+        -2.908485949304484e-05
+      ],
+      [
+        6.931335195803355e-05,
+        -2.908485949304484e-05,
+        2.0300118697136323e-06
+      ]
+    ],
+    "hessian_eigenvalues": [
+      -0.00016041881873341934,
+      7.603906209209578e-06,
+      4.411960004017914e-05
+    ],
+    "is_stationary_at_tolerance_1e-5_per_degree": false,
+    "local_min_from_experiment": {
+      "angles_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "magic": 0.24953369042847964
+    },
+    "local_max_from_experiment": {
+      "angles_deg": [
+        36.00316151988348,
+        14.176297690282292,
+        55.34506246968855
+      ],
+      "magic": 0.4645157745172184
+    },
+    "profiles": [
+      {
+        "angle": "$\\theta_{12}$",
+        "scan_min_deg": 13.409999999999997,
+        "scan_max_deg": 35.391375,
+        "scan_min_magic": 0.41795832434097185,
+        "scan_max_magic": 0.45997569843877445
+      },
+      {
+        "angle": "$\\theta_{13}$",
+        "scan_min_deg": 28.58,
+        "scan_max_deg": 15.599916666666667,
+        "scan_min_magic": 0.4557553773507395,
+        "scan_max_magic": 0.46316980518529616
+      },
+      {
+        "angle": "$\\theta_{23}$",
+        "scan_min_deg": 29.1,
+        "scan_max_deg": 59.599999999999994,
+        "scan_min_magic": 0.4551725830622053,
+        "scan_max_magic": 0.46222577604391485
+      }
+    ],
+    "convergence": [
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 200000.0,
+        "steps": 2001,
+        "magic": 0.4595218398648594
+      },
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 500000.0,
+        "steps": 5001,
+        "magic": 0.45932611906601095
+      },
+      {
+        "phase_factor": 1.0,
+        "lmax_km": 1000000.0,
+        "steps": 10001,
+        "magic": 0.4596082365661384
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 200000.0,
+        "steps": 2001,
+        "magic": 0.4597075618237414
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 500000.0,
+        "steps": 5001,
+        "magic": 0.45957610036809576
+      },
+      {
+        "phase_factor": 2.0,
+        "lmax_km": 1000000.0,
+        "steps": 10001,
+        "magic": 0.45962536650599484
+      }
+    ],
+    "broad_search": {
+      "disclaimer": "Best points found by differential evolution plus multistart local searches; not a proof of global optimality.",
+      "min": {
+        "angles_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "magic": 0.24953369042847964
+      },
+      "max": {
+        "angles_deg": [
+          16.431310149158815,
+          17.685752097240556,
+          20.89647413945135
+        ],
+        "magic": 0.4686940839532741
+      }
+    },
+    "figure": "note_outputs\\io_experimental_profiles.png"
+  }
+]

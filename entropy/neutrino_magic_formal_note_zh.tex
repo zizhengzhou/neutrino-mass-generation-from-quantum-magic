@@ -1,0 +1,423 @@
+\documentclass[11pt,a4paper]{ctexart}
+
+\usepackage[margin=2.15cm]{geometry}
+\usepackage{amsmath,amssymb,bm,mathtools}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black}
+\captionsetup{font=small}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.18em}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\MNL}{\mathcal M_{\mathrm{NL}}}
+
+\title{三味中微子振荡中的 Stabilizer R\'enyi Entropy 与 Non-Local Magic\\
+\large 两种 magic production 定义的数值研究}
+\author{}
+\date{2026年7月}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Liu、Low 与 Yin 研究了标准模型 M\o ller 散射从稳定子初态产生的 magic，并发现关于弱混合角的平均 magic production 在实验值附近取得唯一极小值。本文将相同的研究思路应用于三味中微子真空振荡，并依次考察两种定义。第一种定义把三个 flavor 态视为单 qutrit，在固定 qutrit Pauli frame 中计算传播算符对全部 12 个稳定子态的平均二阶 stabilizer R\'enyi entropy（SRE）。严格复现原数值设置时，normal ordering（NO）的输入混合角位于一个高值结构附近。第二种定义将单中微子嵌入三个 flavor occupation modes 的单激发子空间，并采用 Qian--Wang 的 non-local nonstabilizerness。该量只依赖振荡概率，因而对 flavor rephasing 严格不变。四参数扫描表明，NO 输入点在混合角意义下比 inverted ordering（IO）输入点更接近一族局部极大值，但所识别的极大值并非全局极大值，且景观包含多族极值。当前结果构成一个可检验的数值观察，但不足以单独推断质量排序或宣称实验参数由 magic 极值决定。
+\end{abstract}
+
+\section{研究背景}
+
+Magic（non-stabilizerness）刻画稳定子形式之外的量子计算资源。Clifford 电路能够产生高度纠缠态，但仍可由经典算法高效模拟；通用量子计算还需要 non-Clifford 操作或 magic states。Stabilizer R\'enyi entropy 是一种便于解析与数值计算的 pure-state magic measure\cite{LeoneSRE,WangLi}。
+
+Liu、Low 与 Yin\cite{LiuLowYin} 考察了标准模型带电轻子 $2\to2$ 散射产生的 magic。他们以全部 60 个两比特稳定子态为入射 spin states，计算归一化末态的二阶 SRE，并对初态和散射角平均。在无 $s$ 道阈值的 M\o ller 过程 $e^-e^-\to e^-e^-$ 中，$\sqrt{s}=m_Z$ 时的平均 magic production 关于弱混合角 $s_W^2$ 在
+\begin{equation}
+ s_W^2(m_Z)=0.2317
+\end{equation}
+处取得唯一极小值，与 $\overline{\mathrm{MS}}$ 实验值 $0.23129\pm0.00004$ 亚百分比符合。原文据此提出，标准模型电弱相互作用从计算角度可能倾向于产生较少的量子资源。
+
+该结论是针对特定散射过程、稳定子输入集合、计算基、平均方式和扫描参数得到的数值结果，并不构成“所有标准模型参数都应最小化 magic”的一般定理。中微子振荡提供了一个不同的检验环境：PMNS 参数控制 flavor 与 mass bases 之间的旋转，而传播相位产生可观测的 flavor oscillations。以下先严格实现普通 qutrit 方案，再讨论对非物理 flavor rephasing 不变的 non-local 方案。
+
+\section{三味真空振荡}
+
+Flavor 与 mass eigenstates 的关系写为
+\begin{equation}
+ |\nu_\alpha\rangle=\sum_{i=1}^{3}U_{\alpha i}^{*}|\nu_i\rangle,
+ \qquad \alpha=e,\mu,\tau.
+\end{equation}
+忽略整体相位后，固定能量 $E$ 的真空传播算符为
+\begin{equation}
+ S(L;\Theta)=U(\Theta)
+ \operatorname{diag}\!\left(1,e^{-\ii\Delta_{21}},e^{-\ii\Delta_{31}}\right)
+ U^{\dagger}(\Theta),
+ \label{eq:evolution}
+\end{equation}
+其中
+\begin{equation}
+ \Delta_{i1}=\frac{\Delta m_{i1}^{2}L}{2E}
+ =2.534\,\frac{\Delta m_{i1}^{2}(\mathrm{eV}^{2})L(\mathrm{km})}{E(\mathrm{GeV})}.
+ \label{eq:phase}
+\end{equation}
+概率公式 $\sin^2(1.267\Delta m^2L/E)$ 中的 $1.267$ 是半相位系数；在振幅指数中必须使用 $2\times1.267$。
+
+采用 PDG 参数化，$\Theta=(\theta_{12},\theta_{13},\theta_{23},\delta_{\rm CP})$，并记 $s_{ij}=\sin\theta_{ij}$、$c_{ij}=\cos\theta_{ij}$：
+\begin{equation}
+U=\begin{pmatrix}
+c_{12}c_{13}&s_{12}c_{13}&s_{13}e^{-\ii\delta}\cr
+-s_{12}c_{23}-c_{12}s_{23}s_{13}e^{\ii\delta}&
+c_{12}c_{23}-s_{12}s_{23}s_{13}e^{\ii\delta}&s_{23}c_{13}\cr
+s_{12}s_{23}-c_{12}c_{23}s_{13}e^{\ii\delta}&
+-c_{12}s_{23}-s_{12}c_{23}s_{13}e^{\ii\delta}&c_{23}c_{13}
+\end{pmatrix}.
+\label{eq:pmns}
+\end{equation}
+数值输入沿用原程序：
+\begin{center}
+\begin{tabular}{lcccccc}
+\toprule
+Ordering & $\Delta m_{21}^{2}$ & $\Delta m_{31}^{2}$ & $\theta_{12}$ & $\theta_{13}$ & $\theta_{23}$ & $\delta_{\rm CP}$\\
+\midrule
+NO & $7.42\times10^{-5}$ & $+2.515\times10^{-3}$ & $33.41^\circ$ & $8.58^\circ$ & $49.10^\circ$ & $197^\circ$\\
+IO & $7.42\times10^{-5}$ & $-2.490\times10^{-3}$ & $33.41^\circ$ & $8.58^\circ$ & $49.10^\circ$ & $286^\circ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+质量平方差单位为 $\mathrm{eV}^{2}$。三个混合角在此处取相同近似值，故这些输入不能代替 ordering-specific global-fit likelihood。
+
+\section{方案 I：固定 qutrit Pauli frame 的 SRE}
+
+\subsection{Qutrit Pauli 算符与稳定子输入}
+
+把 $(|\nu_e\rangle,|\nu_\mu\rangle,|\nu_\tau\rangle)$ 识别为 qutrit computational basis $(|0\rangle,|1\rangle,|2\rangle)$。令 $\omega=e^{2\pi\ii/3}$，广义 Pauli generators 定义为
+\begin{equation}
+ X|j\rangle=|j+1\!\!\pmod 3\rangle,
+ \qquad Z|j\rangle=\omega^j|j\rangle.
+\end{equation}
+忽略整体相位的单 qutrit Pauli 集为
+\begin{equation}
+ \mathcal P_1^{(3)}=\{X^aZ^b\,|\,a,b=0,1,2\},
+ \qquad |\mathcal P_1^{(3)}|=9.
+\end{equation}
+单 qutrit 有 12 个稳定子态，可取为四个互无偏基，即 $Z$、$X$、$XZ$ 和 $XZ^2$ 的本征态。记其集合为 $\mathrm{STAB}_1^{(3)}$。
+
+对归一化 pure qutrit state $|\psi\rangle$，本文采用与程序一致的二阶 SRE
+\begin{equation}
+ M_2^{(3)}(|\psi\rangle)
+ =-\log_3\!\left[
+ \frac{1}{3}\sum_{P\in\mathcal P_1^{(3)}}
+ |\langle\psi|P|\psi\rangle|^4\right].
+ \label{eq:qutrit-sre}
+\end{equation}
+若 $|\psi\rangle$ 是稳定子态，三个 mutually commuting Pauli operators 的期望值模长为 1，其余为 0，方括号等于 1，因此 $M_2^{(3)}=0$。
+
+\subsection{传播的平均 magic production}
+
+对稳定子输入 $|s\rangle$，传播后的态为
+\begin{equation}
+ |\psi_s(L;\Theta)\rangle=S(L;\Theta)|s\rangle.
+\end{equation}
+固定基线时的平均 magic-generating power 定义为
+\begin{equation}
+ \mathcal G_2(L;\Theta)
+ =\frac{1}{12}\sum_{|s\rangle\in\mathrm{STAB}_1^{(3)}}
+ M_2^{(3)}\!\left(S(L;\Theta)|s\rangle\right).
+\end{equation}
+进一步在有限传播窗口上均匀平均：
+\begin{equation}
+ \overline{\mathcal G}_2(\Theta)
+ =\frac{1}{L_{\max}}\int_0^{L_{\max}}\mathcal G_2(L;\Theta)\,\mathrm dL.
+ \label{eq:qutrit-average}
+\end{equation}
+数值程序使用等距网格 $L_n$，故实际计算量为
+\begin{equation}
+ \overline{\mathcal G}_2^{(N_L)}(\Theta)
+ =\frac{1}{12N_L}\sum_{s=1}^{12}\sum_{n=1}^{N_L}
+ M_2^{(3)}\!\left(S(L_n;\Theta)|s\rangle\right).
+ \label{eq:qutrit-discrete}
+\end{equation}
+这与原文“从零 magic 的稳定子初态出发并平均 magic production”的计算逻辑一致，但物理过程、Hilbert space dimension 和扫描参数均不同。
+
+\subsection{数值设置与二维切片}
+
+为严格复现原程序，本节取 $E=1~\mathrm{GeV}$、$L_{\max}=2\times10^5~\mathrm{km}$、$N_L=1200$，并在振幅中使用原程序的系数 $1.27$。NO 固定 $\delta_{\rm CP}=197^\circ$，搜索范围为 $0\le\theta_{12}\le45^\circ$、$0\le\theta_{13},\theta_{23}\le90^\circ$；IO 固定 $\delta_{\rm CP}=286^\circ$，原程序对三个角均取 $[0,90^\circ]$。使用 differential evolution 搜索最大值，再以局部优化精化。
+
+给定最优点 $\Theta_\star$，二维切片定义为
+\begin{equation}
+ F_{ij}(\theta_i,\theta_j)
+ =\overline{\mathcal G}_2(\theta_i,\theta_j,Theta_{\star,k}),
+ \qquad k\ne i,j,
+ \label{eq:qutrit-slice}
+\end{equation}
+即第三个角固定在数值极大值。图中的红叉标出实验混合角在所画坐标平面的投影；由于未显示的第三个角固定在 $\Theta_\star$ 而非实验值，红叉不是完整实验三元组在该切片上的函数值。
+
+\subsection{数值结果}
+
+严格复现原设置得到：
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & 数值极大值 $(\theta_{12},\theta_{13},\theta_{23})$ & $\overline{\mathcal G}_{2,\max}$ & 实验点值\\
+\midrule
+NO & $(35.526^\circ,12.280^\circ,54.455^\circ)$ & 0.467171 & 0.461736\\
+IO & $(16.431^\circ,17.707^\circ,20.917^\circ)$ & 0.468455 & 0.459353\\
+\bottomrule
+\end{tabular}
+\end{center}
+NO 与 IO 的实验点分别达到所列最大值的 $98.84\%$ 与 $98.06\%$。比例本身不能衡量参数空间距离；二维图显示，NO 的三个实验混合角在坐标上明显更接近所列高值结构，而 IO 的最高数值极大值位于较远区域。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/original_qutrit_sre_heatmaps.png}
+\caption{普通 qutrit SRE 的二维切片。上排为 NO，下排为 IO；从左到右分别扫描 $(\theta_{12},\theta_{13})$、$(\theta_{12},\theta_{23})$ 和 $(\theta_{13},\theta_{23})$，未显示的第三个角固定在相应数值极大值。青星表示极大值，红叉表示实验混合角的二维投影。每幅图采用独立色标。}
+\label{fig:qutrit-maps}
+\end{figure}
+
+式~\eqref{eq:phase} 表明物理振幅应使用 $2\times1.267$。改用正确相位、$N_L=2401$ 后得到
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & 极大值 $(\theta_{12},\theta_{13},\theta_{23})$ & 最大值 & 实验点值\\
+\midrule
+NO & $(35.540^\circ,12.215^\circ,54.416^\circ)$ & 0.467411 & 0.462097\\
+IO & $(16.431^\circ,17.686^\circ,20.896^\circ)$ & 0.468694 & 0.459732\\
+\bottomrule
+\end{tabular}
+\end{center}
+极值位置只发生小幅移动。这是因为把振幅相位加倍等价于把 $L$ 窗口伸长一倍；在足够长且采样充分的窗口内，两个有限区间平均趋向相同的 phase-torus average。不过严格数值比较仍必须报告所用相位和窗口。
+
+\subsection{Flavor rephasing 的限制}
+
+Flavor basis 允许非物理重相位
+\begin{equation}
+ |\nu_\alpha\rangle\longrightarrow e^{\ii\phi_\alpha}|\nu_\alpha\rangle,
+ \qquad D_f=\operatorname{diag}(e^{\ii\phi_e},e^{\ii\phi_\mu},e^{\ii\phi_\tau}),
+\end{equation}
+从而
+\begin{equation}
+ S\longrightarrow S'=D_fSD_f^\dagger.
+ \label{eq:rephase-s}
+\end{equation}
+所有振荡概率 $|S_{\alpha\beta}|^2$ 保持不变。然而，若 qutrit Pauli operators 和 stabilizer frame 固定不动，输出态相当于受到 $D_f$ 作用。SRE 只保证在 Clifford transformations 下不变；一般连续对角矩阵 $D_f$ 不是 qutrit Clifford operator，因此
+\begin{equation}
+ M_2^{(3)}(D_f|\psi\rangle)\ne M_2^{(3)}(|\psi\rangle)
+\end{equation}
+通常成立。若同时重相位 Pauli/stabilizer frame，则数值不变；原方案固定 frame，因而测量的是某一 convention 下的 computational magic。图~\ref{fig:qutrit-maps} 的高值结构是有效的数值结果，但不能直接提升为 flavor-rephasing-invariant observable。
+
+\section{方案 II：Flavor-mode non-local magic}
+
+\subsection{单激发 mode 嵌入与 Schmidt 分解}
+
+对初始 flavor $\beta$，传播态为
+\begin{equation}
+ |\psi_\beta(L)\rangle
+ =\sum_{\alpha=e,\mu,\tau}S_{\alpha\beta}(L)|\nu_\alpha\rangle.
+\end{equation}
+将三个 flavor 看作三个 occupation modes，单中微子态嵌入为
+\begin{equation}
+ |\psi_\beta(L)\rangle
+ =S_{e\beta}|100\rangle+S_{\mu\beta}|010\rangle+S_{\tau\beta}|001\rangle.
+ \label{eq:mode-state}
+\end{equation}
+对 bipartition $\alpha\,|\,\overline\alpha$，令
+\begin{equation}
+ p_{\alpha\beta}=|S_{\alpha\beta}|^2
+ =P(\nu_\beta\to\nu_\alpha).
+\end{equation}
+把其余两个 mode 的归一化单激发态记为 $|\chi_{\alpha\beta}\rangle$，则式~\eqref{eq:mode-state} 可写为
+\begin{equation}
+ |\psi_\beta\rangle
+ =\sqrt{p_{\alpha\beta}}e^{\ii\varphi}|1\rangle_\alpha|0\rangle_{\bar\alpha}
+ +\sqrt{1-p_{\alpha\beta}}|0\rangle_\alpha|\chi_{\alpha\beta}\rangle_{\bar\alpha}.
+\end{equation}
+两项在两侧均正交，因此 Schmidt weights 恰为 $p_{\alpha\beta}$ 与 $1-p_{\alpha\beta}$。局域酉变换可以移去 $\varphi$ 并把 $|\chi\rangle$ 旋转到固定 basis state，得到等价两比特 Schmidt representative
+\begin{equation}
+ |\psi_p\rangle=\sqrt p|00\rangle+\sqrt{1-p}|11\rangle.
+ \label{eq:schmidt-state}
+\end{equation}
+
+\subsection{Qian--Wang 公式的显式推导}
+
+Qian 与 Wang\cite{QianWang} 将 pure-state non-local nonstabilizerness 定义为在 local-unitary orbit 上最小化的 nonstabilizerness。对两比特 pure states，该量只依赖 Schmidt coefficients，可在式~\eqref{eq:schmidt-state} 上计算。令
+\begin{equation}
+ z=2p-1,qquad c=2\sqrt{p(1-p)}.
+\end{equation}
+Schmidt state 的非零 Pauli expectations 为
+\begin{align}
+ \langle II\rangle&=\langle ZZ\rangle=1,\cr
+ \langle ZI\rangle&=\langle IZ\rangle=z,\cr
+ \langle XX\rangle&=c,qquad \langle YY\rangle=-c.
+\end{align}
+因此二阶两比特 SRE 中的 Pauli fourth moment 为
+\begin{align}
+ \frac14\sum_{P\in\mathcal P_2}|\langle P\rangle|^4
+ &=\frac14\left(2+2z^4+2c^4\right)\cr
+ &=1+4p(p-1)(1-2p)^2.
+\end{align}
+采用自然对数，本文使用的 non-local SRE 为
+\begin{equation}
+ \boxed{\MNL(p)
+ =-\ln\!\left[1+4p(p-1)(1-2p)^2\right].}
+ \label{eq:qian-wang}
+\end{equation}
+对数底只改变整体归一化，不改变极值位置。式~\eqref{eq:qian-wang} 在 $p=0,1/2,1$ 时为零：product states 与 maximally entangled Bell state 都可由 stabilizer representatives 表示。其最大值为 $\ln(4/3)$，发生在
+\begin{equation}
+ p=\frac12\left(1\pm\frac{1}{\sqrt2}\right).
+\end{equation}
+
+\subsection{三味平均与重相位不变性}
+
+对三个初始 flavors、三个 mode cuts 以及传播窗口平均，定义
+\begin{equation}
+ \overline{\MNL}_{\rm mode}(\Theta)
+ =\frac1{9L_{\max}}\sum_{\alpha,\beta}
+ \int_0^{L_{\max}}
+ \MNL\!\left(|S_{\alpha\beta}(L;\Theta)|^2\right)\,\mathrm dL,
+ \label{eq:mode-average}
+\end{equation}
+离散实现为
+\begin{equation}
+ \overline{\MNL}_{\rm mode}^{(N_L)}
+ =\frac1{9N_L}\sum_{\alpha,\beta,n}
+ \MNL(P_{\beta\to\alpha}(L_n)).
+\end{equation}
+由式~\eqref{eq:rephase-s}，$S'_{\alpha\beta}=e^{\ii(\phi_\alpha-\phi_\beta)}S_{\alpha\beta}$，故
+\begin{equation}
+ |S'_{\alpha\beta}|^2=|S_{\alpha\beta}|^2,
+ \qquad \overline{\MNL}'_{\rm mode}=\overline{\MNL}_{\rm mode}.
+\end{equation}
+这里的“基无关”准确地指：在固定 flavor-mode partition 下，对 flavor rephasing 和 bipartition 两侧的局域酉变换不变；它并非对任意 global $U(3)$ flavor rotation 不变。Flavor labels 由 charged-current weak interactions 操作性地区分，因此固定该 partition 具有物理意义。
+
+\section{Non-local 方案的数值结果}
+
+\subsection{扫描设置与极值判据}
+
+本节统一使用物理相位系数 $2\times1.267$、$E=1~\mathrm{GeV}$、$L_{\max}=2\times10^5~\mathrm{km}$。搜索域为
+\begin{equation}
+ 0\le\theta_{12},\theta_{13},\theta_{23}\le90^\circ,
+ \qquad 0\le\delta_{\rm CP}<360^\circ.
+\end{equation}
+极值发现阶段使用 1201 个 $L$ 点以及每个优化方向 1031 个 Sobol/motivated starts；候选点以 4801 点精化，并用有限差分和多尺度随机扰动检查局部极值类型。该程序给出重复发现的数值极值族，但不是解析完备性证明。
+
+按三个混合角的 ordinary Euclidean distance 选择，离输入角最近的局部极大值为
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Ordering & 输入值 & 局部极大值 $(\theta_{12},\theta_{13},\theta_{23},\delta)$ & 角距离\\
+\midrule
+NO & 0.153484 & $(35.913^\circ,11.954^\circ,54.120^\circ,180.000^\circ)$; 0.159951 & $6.546^\circ$\\
+IO & 0.144793 & $(35.913^\circ,11.954^\circ,35.881^\circ,0.000^\circ)$; 0.159944 & $13.870^\circ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+若把周期化的 $\delta_{\rm CP}$ 距离也等权计入，最近极大值会改变；因此“最近”不是 coordinate-independent statistical statement。严谨比较应使用实验 covariance 或完整 likelihood。
+
+多起点目录中发现的最高极大值约为
+\begin{align}
+ \mathrm{NO}:&\ (11.212^\circ,13.629^\circ,78.796^\circ,180.007^\circ),
+ &\overline{\MNL}_{\rm mode}&=0.201285,\cr
+ \mathrm{IO}:&\ (13.884^\circ,10.885^\circ,76.117^\circ,360.000^\circ),
+ &\overline{\MNL}_{\rm mode}&=0.201293.
+\end{align}
+因此上表中靠近实验混合角的点明确是局部极大值，而不是全局极大值。解析全局最小值为零，例如无混合点使所有 transition probabilities 为 0 或 1。
+
+\subsection{全景二维切片}
+
+对每个 ordering，图~\ref{fig:mode-full} 把未显示的参数固定在上表所列局部极大值，并扫描三个 angle planes。青色加号表示四维局部极大值，绿色三角表示当前 $0^\circ$--$90^\circ$ 二维切片中的最高网格点。两者通常不重合，正是因为完整景观存在更高的不连通 extrema。红叉表示实验混合角的二维投影，而非完整实验四元组在该切片上的函数值。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/mode_nonlocal_angle_heatmaps.png}
+\caption{Flavor-mode non-local magic 的全景二维切片。上排为 NO，下排为 IO。青色加号为已验证四维局部极大值，绿色上三角为所画切片的全局最高网格点，黄色下三角为切片最低点，红叉为实验混合角的二维投影。各标题列出固定的第三个角与 $\delta_{\rm CP}$。}
+\label{fig:mode-full}
+\end{figure}
+
+\subsection{包含实验投影的局部放大}
+
+全景图采用共享色标，$0.15995$ 附近的局部曲率会被 $0.20$ 左右的更高峰压缩。图~\ref{fig:mode-zoom} 使用每幅图独立的局部色标，并自动扩展窗口以同时包含局部极大值和实验投影。对 NO 的三个 angle planes，网格最大值均位于 $(35.9128^\circ,11.9541^\circ,54.1197^\circ)$ 的相应投影；有限差分 Hessian 在该点的四个 eigenvalues 均为负，随机邻域扰动亦降低目标函数。这些检查确认其局部极大值性质，但不改变它并非全局极大值的事实。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{note_outputs/mode_nonlocal_local_maximum_zooms.png}
+\caption{四维局部极大值附近的二维放大图。青色加号表示局部极大值，红叉表示实验混合角的二维投影；所有面均使用独立色标。IO 的部分实验投影距离峰较远，因此坐标窗口相应扩展。}
+\label{fig:mode-zoom}
+\end{figure}
+
+完整极值目录见图~\ref{fig:catalogue}。目录在当前分辨率下包含 NO 的 23 个局部极小值族和 23 个局部极大值族，以及 IO 的 19 个局部极小值族和 21 个局部极大值族。边界退化、flat $\delta$ directions 和 PMNS 参数对称性会产生 coordinate copies，故这些数目不能解释为同样多的独立物理机制。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{note_outputs/mode_nonlocal_extrema_catalogue.png}
+\caption{多起点搜索得到的数值极值族投影。圆点为局部极小值，三角为局部极大值，颜色表示目标函数值；红星为实验输入，黄色叉和青色加号分别标出按混合角距离最近的极小值与极大值。二维投影中的接近不等于完整参数空间中的接近。}
+\label{fig:catalogue}
+\end{figure}
+
+\section{比较与讨论}
+
+两种方案都在 NO 的
+\begin{equation}
+ (\theta_{12},\theta_{13},\theta_{23})\simeq(36^\circ,12^\circ,54^\circ)
+\end{equation}
+附近识别出高值结构，而输入角为 $(33.41^\circ,8.58^\circ,49.10^\circ)$。这一重复出现值得进一步检验。然而，两种量的物理含义不同：
+\begin{enumerate}[leftmargin=2.3em]
+\item 普通 qutrit SRE 测量固定 flavor computational frame 中的 magic-generating power；它对一般 flavor rephasing 敏感。
+\item Flavor-mode non-local magic 测量各 flavor mode 与其余 modes 之间、不能由局域酉变换移除的 nonstabilizerness；它由 oscillation probabilities 构造并对 flavor rephasing 不变。
+\item 原 M\o ller 工作发现的是关于 $s_W^2$ 的 magic minimum；本文靠近 NO 输入角的结构是 local maximum。没有一般资源论原理要求不同过程和不同参数具有相同极值方向。
+\end{enumerate}
+
+现阶段不能由这些图推出“NO 更自然”或“PMNS 参数由 magic 决定”，原因包括：
+\begin{enumerate}[leftmargin=2.3em]
+\item 当前输入未包含 ordering-specific best fits、参数相关性与实验误差面；按角度的 Euclidean distance 不是统计显著性。
+\item Non-local landscape 含有许多 extrema，存在 look-elsewhere effect。需要用随机 PMNS/Haar baseline 校准实验点偶然靠近某个极值的概率。
+\item 长 $L/E$ 真空平均对 $\Delta m_{31}^2$ 的符号本身较不敏感；NO/IO 差别的一部分来自所输入的 $\delta_{\rm CP}$。
+\item 均匀 $L$ 平均不是具体实验的 event distribution。现实分析必须加入能谱、baseline distribution、matter effects 和 detector weighting。
+\end{enumerate}
+
+可定义与实验 likelihood 相容的 extremality statistic
+\begin{equation}
+ \Delta\chi^2_{\rm ext}(O)
+ =\min_{\Theta_\star\in\mathcal E_O}
+ \Delta\chi^2_O(\Theta_\star),
+\end{equation}
+其中 $\mathcal E_O$ 是 ordering $O$ 的已验证极值集合。只有当该统计量在 NO 与 IO 之间表现出稳定差异，并通过随机基线校准后，才能讨论 ordering preference。
+
+\section{结论}
+
+普通 qutrit SRE 复现了 NO 实验混合角靠近高 magic 区域的数值现象，但该量依赖固定的 qutrit Pauli frame，不能作为 flavor-rephasing-invariant observable。Flavor-mode non-local construction 消除了这一 convention dependence，并在 NO 实验角附近同样识别出一族局部极大值；局部放大图与 Hessian/邻域检验确认了该点的局部极大值性质。该局部峰并不突出于整个参数空间，且不是全局极大值。最稳健的当前结论是：NO 输入角与两种不同 magic constructions 的局部高值结构存在数值上的接近，而这种接近是否具有统计和物理意义，仍需完整 oscillation likelihood、matter effects、realistic averaging 与随机基线分析。
+
+\section*{数值复现文件}
+\begin{itemize}[leftmargin=2.2em]
+\item \texttt{neutrino\_magic\_check.py}: 普通 qutrit SRE；
+\item \texttt{neutrino\_mode\_nonlocal\_scan.py}: flavor-mode non-local magic；
+\item \texttt{enumerate\_mode\_nonlocal\_extrema.py}: 四维极值目录；
+\item \texttt{plot\_mode\_nonlocal\_note\_figures.py}: 本文图形；
+\item \texttt{note\_outputs/original\_qutrit\_sre\_results.json}: qutrit 复算结果；
+\item \texttt{note\_outputs/mode\_nonlocal\_extrema.json}: non-local 极值结果。
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{LiuLowYin}
+Q. Liu, I. Low, and Z. Yin,
+``A Quantum Computational Determination of the Weak Mixing Angle in the Standard Model,''
+arXiv:2509.18251 (2025).
+
+\bibitem{LeoneSRE}
+L. Leone, S. F. E. Oliviero, and A. Hamma,
+``Stabilizer R\'enyi Entropy,''
+Phys. Rev. Lett. \textbf{128}, 050402 (2022), arXiv:2106.12587.
+
+\bibitem{WangLi}
+Y. Wang and Y. Li,
+``Stabilizer R\'enyi entropy on qudits,''
+Quantum Inf. Process. \textbf{22}, 444 (2023),
+doi:10.1007/s11128-023-04186-9.
+
+\bibitem{QianWang}
+D. Qian and J. Wang,
+``Quantum Non-Local Nonstabilizerness,''
+Phys. Rev. A \textbf{111}, 052443 (2025), arXiv:2502.06393.
+\end{thebibliography}
+
+\end{document}

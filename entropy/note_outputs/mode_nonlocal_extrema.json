@@ -1,0 +1,1500 @@
+[
+  {
+    "ordering": "NO",
+    "domain_deg": [
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        360.0
+      ]
+    ],
+    "experimental_point": [
+      33.41,
+      8.58,
+      49.1,
+      197.0
+    ],
+    "experimental_value": 0.15348356014721642,
+    "starts_per_optimization_direction": 1031,
+    "discovery_steps": 1201,
+    "refine_steps": 4801,
+    "completeness_disclaimer": "All repeatedly discovered numerical extremum levels in this multistart scan; not an analytic proof that no additional small-basin extrema exist.",
+    "families": {
+      "minimum": [
+        {
+          "value_level_discovery": 0.0,
+          "value_refined": 5.046351501686705e-17,
+          "representative_point": [
+            0.0,
+            0.0,
+            90.0,
+            197.0
+          ],
+          "basin_hits": 111,
+          "delta_flat": true,
+          "angle_distance_deg": 53.503780240278346,
+          "four_parameter_distance_deg": 53.503780240278346,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04558,
+          "value_refined": 0.04556908130942832,
+          "representative_point": [
+            0.0,
+            25.225027592350056,
+            90.0,
+            197.0
+          ],
+          "basin_hits": 71,
+          "delta_flat": true,
+          "angle_distance_deg": 55.3723310286834,
+          "four_parameter_distance_deg": 55.3723310286834,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04556,
+          "value_refined": 0.04557291440633341,
+          "representative_point": [
+            0.0,
+            0.0,
+            64.77518111355222,
+            197.0
+          ],
+          "basin_hits": 72,
+          "delta_flat": true,
+          "angle_distance_deg": 37.88872923367401,
+          "four_parameter_distance_deg": 37.88872923367401,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04565,
+          "value_refined": 0.045673868973636296,
+          "representative_point": [
+            25.22414572989524,
+            0.0,
+            90.0,
+            197.0
+          ],
+          "basin_hits": 173,
+          "delta_flat": true,
+          "angle_distance_deg": 42.58444093951912,
+          "four_parameter_distance_deg": 42.58444093951912,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.06164,
+          "value_refined": 0.06162782716051934,
+          "representative_point": [
+            90.0,
+            0.0,
+            45.00001472812454,
+            197.0
+          ],
+          "basin_hits": 30,
+          "delta_flat": true,
+          "angle_distance_deg": 57.383398115043654,
+          "four_parameter_distance_deg": 57.383398115043654,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.06163,
+          "value_refined": 0.06163266535263277,
+          "representative_point": [
+            0.0,
+            0.0,
+            45.000002756931835,
+            197.0
+          ],
+          "basin_hits": 27,
+          "delta_flat": true,
+          "angle_distance_deg": 34.73693246953689,
+          "four_parameter_distance_deg": 34.73693246953689,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.06173,
+          "value_refined": 0.06177159462431792,
+          "representative_point": [
+            44.99999638467403,
+            0.0,
+            90.0,
+            197.0
+          ],
+          "basin_hits": 77,
+          "delta_flat": true,
+          "angle_distance_deg": 43.367665560838724,
+          "four_parameter_distance_deg": 43.367665560838724,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1178,
+          "value_refined": 0.11782595670221128,
+          "representative_point": [
+            5.083130576872385,
+            22.788690351099092,
+            24.842015443639475,
+            180.00012492498124
+          ],
+          "basin_hits": 37,
+          "delta_flat": false,
+          "angle_distance_deg": 39.90924989955291,
+          "four_parameter_distance_deg": 43.379073066528385,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.11791,
+          "value_refined": 0.11795963741361648,
+          "representative_point": [
+            67.13299294603058,
+            4.704396708951202,
+            22.86333063822027,
+            180.00025273604084
+          ],
+          "basin_hits": 46,
+          "delta_flat": false,
+          "angle_distance_deg": 42.90248679630318,
+          "four_parameter_distance_deg": 46.147749461327535,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1179,
+          "value_refined": 0.11796260863729048,
+          "representative_point": [
+            22.86711996806333,
+            4.703915203399121,
+            67.13713133090974,
+            179.99919250545767
+          ],
+          "basin_hits": 42,
+          "delta_flat": false,
+          "angle_distance_deg": 21.2488696020926,
+          "four_parameter_distance_deg": 27.212899787292454,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12469,
+          "value_refined": 0.12472556153831814,
+          "representative_point": [
+            90.0,
+            23.705505462151134,
+            66.65021382745918,
+            197.0
+          ],
+          "basin_hits": 7,
+          "delta_flat": true,
+          "angle_distance_deg": 61.14915388519373,
+          "four_parameter_distance_deg": 61.14915388519373,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1247,
+          "value_refined": 0.12472577779685234,
+          "representative_point": [
+            0.0,
+            23.70615064592951,
+            66.65103405301156,
+            197.0
+          ],
+          "basin_hits": 6,
+          "delta_flat": true,
+          "angle_distance_deg": 40.65793071091204,
+          "four_parameter_distance_deg": 40.65793071091204,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12474,
+          "value_refined": 0.12478682604606968,
+          "representative_point": [
+            0.0,
+            66.29396889156585,
+            66.64035113857284,
+            197.0
+          ],
+          "basin_hits": 7,
+          "delta_flat": true,
+          "angle_distance_deg": 68.95501593996673,
+          "four_parameter_distance_deg": 68.95501593996673,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12473,
+          "value_refined": 0.12479118098930715,
+          "representative_point": [
+            90.0,
+            66.29485006685003,
+            66.64052498494343,
+            197.0
+          ],
+          "basin_hits": 6,
+          "delta_flat": true,
+          "angle_distance_deg": 82.71095474594888,
+          "four_parameter_distance_deg": 82.71095474594888,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12484,
+          "value_refined": 0.12489403183377597,
+          "representative_point": [
+            66.2979242759231,
+            0.0,
+            66.65593692084742,
+            197.0
+          ],
+          "basin_hits": 25,
+          "delta_flat": true,
+          "angle_distance_deg": 38.254972021263136,
+          "four_parameter_distance_deg": 38.254972021263136,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12482,
+          "value_refined": 0.1248962113945782,
+          "representative_point": [
+            23.702143204967555,
+            0.0,
+            66.6563606863333,
+            197.0
+          ],
+          "basin_hits": 22,
+          "delta_flat": true,
+          "angle_distance_deg": 21.819364887674595,
+          "four_parameter_distance_deg": 21.819364887674595,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13185,
+          "value_refined": 0.13187155690724278,
+          "representative_point": [
+            44.99765705994739,
+            57.93974035822601,
+            44.99858953226454,
+            227.05373225818207
+          ],
+          "basin_hits": 56,
+          "delta_flat": false,
+          "angle_distance_deg": 50.86727171959672,
+          "four_parameter_distance_deg": 59.0821982905323,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13411,
+          "value_refined": 0.13412972889472694,
+          "representative_point": [
+            54.73839313064566,
+            30.00342625740667,
+            35.26999810831667,
+            180.0000631268834
+          ],
+          "basin_hits": 52,
+          "delta_flat": false,
+          "angle_distance_deg": 33.24353318264891,
+          "four_parameter_distance_deg": 37.33805501302698,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1341,
+          "value_refined": 0.13413543409169715,
+          "representative_point": [
+            35.2596486375741,
+            30.005794113089433,
+            54.72614182599113,
+            180.00005028053636
+          ],
+          "basin_hits": 46,
+          "delta_flat": false,
+          "angle_distance_deg": 22.229244820846798,
+          "four_parameter_distance_deg": 27.984596044421227,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13423,
+          "value_refined": 0.13428067383730377,
+          "representative_point": [
+            45.000592010070875,
+            0.0,
+            44.99999185806763,
+            197.0
+          ],
+          "basin_hits": 83,
+          "delta_flat": true,
+          "angle_distance_deg": 14.992274340733983,
+          "four_parameter_distance_deg": 14.992274340733983,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.14316,
+          "value_refined": 0.14320536420842078,
+          "representative_point": [
+            29.335019576331238,
+            41.09585550097183,
+            29.28138003210369,
+            238.71527133102373
+          ],
+          "basin_hits": 11,
+          "delta_flat": false,
+          "angle_distance_deg": 38.297049779914666,
+          "four_parameter_distance_deg": 56.628860875583506,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.14318,
+          "value_refined": 0.14320922867983715,
+          "representative_point": [
+            60.66471592254486,
+            41.095439835205845,
+            60.7171268951259,
+            238.71341525727425
+          ],
+          "basin_hits": 9,
+          "delta_flat": false,
+          "angle_distance_deg": 43.98898731492882,
+          "four_parameter_distance_deg": 60.622108322119324,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.14311,
+          "value_refined": 0.14326747831612477,
+          "representative_point": [
+            45.00107873176899,
+            21.67108903167733,
+            66.58649437198066,
+            270.01357609978135
+          ],
+          "basin_hits": 15,
+          "delta_flat": false,
+          "angle_distance_deg": 24.728671691433032,
+          "four_parameter_distance_deg": 77.08754437975854,
+          "refinement_success": true
+        }
+      ],
+      "maximum": [
+        {
+          "value_level_discovery": 0.15384,
+          "value_refined": 0.15398947153756423,
+          "representative_point": [
+            36.30606982719669,
+            18.917637247041135,
+            36.2413723843567,
+            180.00023900041614
+          ],
+          "basin_hits": 2,
+          "delta_flat": false,
+          "angle_distance_deg": 16.75106768099263,
+          "four_parameter_distance_deg": 23.8660877082141,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15387,
+          "value_refined": 0.1539917899315106,
+          "representative_point": [
+            22.938453643311533,
+            33.99581408067752,
+            66.96789228035341,
+            179.99986176258975
+          ],
+          "basin_hits": 3,
+          "delta_flat": false,
+          "angle_distance_deg": 32.785339147645765,
+          "four_parameter_distance_deg": 36.93078882338166,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15881,
+          "value_refined": 0.15889261839148125,
+          "representative_point": [
+            0.0,
+            13.716160636229334,
+            13.725482621341191,
+            197.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": true,
+          "angle_distance_deg": 48.928158823464685,
+          "four_parameter_distance_deg": 48.928158823464685,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15891,
+          "value_refined": 0.15900213475966202,
+          "representative_point": [
+            90.0,
+            76.28563569521577,
+            76.27491159784773,
+            197.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": true,
+          "angle_distance_deg": 92.33069384145294,
+          "four_parameter_distance_deg": 92.33069384145294,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15892,
+          "value_refined": 0.1590039448855431,
+          "representative_point": [
+            0.0,
+            76.28584093269419,
+            76.27496362828356,
+            197.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 80.24205658257907,
+          "four_parameter_distance_deg": 80.24205658257907,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15893,
+          "value_refined": 0.15901716650544095,
+          "representative_point": [
+            13.716760317807681,
+            0.0,
+            76.27353355445705,
+            197.0
+          ],
+          "basin_hits": 14,
+          "delta_flat": true,
+          "angle_distance_deg": 34.63872132477579,
+          "four_parameter_distance_deg": 34.63872132477579,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15991,
+          "value_refined": 0.15994678338643306,
+          "representative_point": [
+            54.08637738473741,
+            11.953225905789603,
+            35.880193431551774,
+            179.9999629142582
+          ],
+          "basin_hits": 37,
+          "delta_flat": false,
+          "angle_distance_deg": 24.772051196353477,
+          "four_parameter_distance_deg": 30.044230417691757,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1599,
+          "value_refined": 0.15995055710596262,
+          "representative_point": [
+            35.91283580118958,
+            11.954074773581846,
+            54.119727842432894,
+            179.99982091632643
+          ],
+          "basin_hits": 42,
+          "delta_flat": false,
+          "angle_distance_deg": 6.545703570857275,
+          "four_parameter_distance_deg": 18.21681432398393,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15985,
+          "value_refined": 0.15995241634129148,
+          "representative_point": [
+            45.00115610901957,
+            35.782874258660165,
+            45.00161628155663,
+            180.0001550777409
+          ],
+          "basin_hits": 35,
+          "delta_flat": false,
+          "angle_distance_deg": 29.852102387934746,
+          "four_parameter_distance_deg": 34.353205736300616,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.16907,
+          "value_refined": 0.16914049336191375,
+          "representative_point": [
+            0.0,
+            50.302402968281385,
+            72.25587187537079,
+            197.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 58.25102069282772,
+          "four_parameter_distance_deg": 58.25102069282772,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.16909,
+          "value_refined": 0.1691469064426699,
+          "representative_point": [
+            90.0,
+            50.302045622121945,
+            72.25567387545955,
+            197.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 74.0225804975824,
+          "four_parameter_distance_deg": 74.0225804975824,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1692,
+          "value_refined": 0.16929098656786826,
+          "representative_point": [
+            39.72312958659333,
+            0.0,
+            72.23156037951182,
+            197.0
+          ],
+          "basin_hits": 27,
+          "delta_flat": true,
+          "angle_distance_deg": 25.466469931423966,
+          "four_parameter_distance_deg": 25.466469931423966,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17194,
+          "value_refined": 0.1719016824067283,
+          "representative_point": [
+            45.0000078451182,
+            35.26439167518323,
+            45.00000430317698,
+            269.9999278352657
+          ],
+          "basin_hits": 79,
+          "delta_flat": false,
+          "angle_distance_deg": 29.380180490229407,
+          "four_parameter_distance_deg": 78.69043442244079,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17247,
+          "value_refined": 0.17253626168532823,
+          "representative_point": [
+            0.0,
+            17.734248472668533,
+            50.36511709908039,
+            197.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 34.66451912797493,
+          "four_parameter_distance_deg": 34.66451912797493,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1725,
+          "value_refined": 0.17259001362719203,
+          "representative_point": [
+            0.0,
+            72.27149608052304,
+            50.367828376102665,
+            197.0
+          ],
+          "basin_hits": 11,
+          "delta_flat": true,
+          "angle_distance_deg": 71.93359550145212,
+          "four_parameter_distance_deg": 71.93359550145212,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17263,
+          "value_refined": 0.17271820836033538,
+          "representative_point": [
+            72.26422064086198,
+            0.0,
+            50.34858756512772,
+            197.0
+          ],
+          "basin_hits": 12,
+          "delta_flat": true,
+          "angle_distance_deg": 39.80987104370695,
+          "four_parameter_distance_deg": 39.80987104370695,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17265,
+          "value_refined": 0.1727217865312277,
+          "representative_point": [
+            17.735736711752597,
+            0.0,
+            50.348252704340794,
+            197.0
+          ],
+          "basin_hits": 16,
+          "delta_flat": true,
+          "angle_distance_deg": 17.912483480611904,
+          "four_parameter_distance_deg": 17.912483480611904,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17816,
+          "value_refined": 0.17825416213535097,
+          "representative_point": [
+            22.96446666633447,
+            71.83659389414748,
+            30.2538942653352,
+            0.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": false,
+          "angle_distance_deg": 66.82575505803118,
+          "four_parameter_distance_deg": 176.16663003837016,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1782,
+          "value_refined": 0.17828204367526224,
+          "representative_point": [
+            25.63831731008465,
+            51.65387333787967,
+            78.82571114423139,
+            0.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": false,
+          "angle_distance_deg": 52.909125103243895,
+          "four_parameter_distance_deg": 171.37203832361544,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17822,
+          "value_refined": 0.17828629850875233,
+          "representative_point": [
+            16.831540259081354,
+            6.906039293556094,
+            37.813879042573745,
+            179.97621800785885
+          ],
+          "basin_hits": 3,
+          "delta_flat": false,
+          "angle_distance_deg": 20.125208026095894,
+          "four_parameter_distance_deg": 26.35968799909407,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1783,
+          "value_refined": 0.17837996175689627,
+          "representative_point": [
+            20.673118407589207,
+            51.167176599253374,
+            18.94175761825015,
+            222.2524852985746
+          ],
+          "basin_hits": 439,
+          "delta_flat": false,
+          "angle_distance_deg": 53.71606228076905,
+          "four_parameter_distance_deg": 59.35573570183581,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17831,
+          "value_refined": 0.17838584775358518,
+          "representative_point": [
+            69.34917831208283,
+            51.165569774063705,
+            71.02660912218956,
+            222.25015618044372
+          ],
+          "basin_hits": 142,
+          "delta_flat": false,
+          "angle_distance_deg": 59.882647556087726,
+          "four_parameter_distance_deg": 64.98847486642089,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.20117,
+          "value_refined": 0.2012846484491952,
+          "representative_point": [
+            11.211731178470318,
+            13.629439285909589,
+            78.79585378124747,
+            180.00660663239233
+          ],
+          "basin_hits": 136,
+          "delta_flat": false,
+          "angle_distance_deg": 37.41795969280278,
+          "four_parameter_distance_deg": 41.09597456830128,
+          "refinement_success": true
+        }
+      ]
+    },
+    "nearest_extremum_family": {
+      "minimum": {
+        "by_mixing_angles": {
+          "value_level_discovery": 0.13423,
+          "value_refined": 0.13428067383730377,
+          "representative_point": [
+            45.000592010070875,
+            0.0,
+            44.99999185806763,
+            197.0
+          ],
+          "basin_hits": 83,
+          "delta_flat": true,
+          "angle_distance_deg": 14.992274340733983,
+          "four_parameter_distance_deg": 14.992274340733983,
+          "refinement_success": true
+        },
+        "by_all_four_parameters": {
+          "value_level_discovery": 0.13423,
+          "value_refined": 0.13428067383730377,
+          "representative_point": [
+            45.000592010070875,
+            0.0,
+            44.99999185806763,
+            197.0
+          ],
+          "basin_hits": 83,
+          "delta_flat": true,
+          "angle_distance_deg": 14.992274340733983,
+          "four_parameter_distance_deg": 14.992274340733983,
+          "refinement_success": true
+        }
+      },
+      "maximum": {
+        "by_mixing_angles": {
+          "value_level_discovery": 0.1599,
+          "value_refined": 0.15995055710596262,
+          "representative_point": [
+            35.91283580118958,
+            11.954074773581846,
+            54.119727842432894,
+            179.99982091632643
+          ],
+          "basin_hits": 42,
+          "delta_flat": false,
+          "angle_distance_deg": 6.545703570857275,
+          "four_parameter_distance_deg": 18.21681432398393,
+          "refinement_success": true
+        },
+        "by_all_four_parameters": {
+          "value_level_discovery": 0.17265,
+          "value_refined": 0.1727217865312277,
+          "representative_point": [
+            17.735736711752597,
+            0.0,
+            50.348252704340794,
+            197.0
+          ],
+          "basin_hits": 16,
+          "delta_flat": true,
+          "angle_distance_deg": 17.912483480611904,
+          "four_parameter_distance_deg": 17.912483480611904,
+          "refinement_success": true
+        }
+      }
+    }
+  },
+  {
+    "ordering": "IO",
+    "domain_deg": [
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        360.0
+      ]
+    ],
+    "experimental_point": [
+      33.41,
+      8.58,
+      49.1,
+      286.0
+    ],
+    "experimental_value": 0.144793489712318,
+    "starts_per_optimization_direction": 1031,
+    "discovery_steps": 1201,
+    "refine_steps": 4801,
+    "completeness_disclaimer": "All repeatedly discovered numerical extremum levels in this multistart scan; not an analytic proof that no additional small-basin extrema exist.",
+    "families": {
+      "minimum": [
+        {
+          "value_level_discovery": 0.0,
+          "value_refined": 5.077184606584994e-17,
+          "representative_point": [
+            0.0,
+            0.0,
+            90.0,
+            286.0
+          ],
+          "basin_hits": 130,
+          "delta_flat": true,
+          "angle_distance_deg": 53.503780240278346,
+          "four_parameter_distance_deg": 53.503780240278346,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04557,
+          "value_refined": 0.0455581820945198,
+          "representative_point": [
+            0.0,
+            0.0,
+            64.77460137706184,
+            286.0
+          ],
+          "basin_hits": 82,
+          "delta_flat": true,
+          "angle_distance_deg": 37.88848939097188,
+          "four_parameter_distance_deg": 37.88848939097188,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04559,
+          "value_refined": 0.04556354872808196,
+          "representative_point": [
+            0.0,
+            25.225283294603397,
+            90.0,
+            286.0
+          ],
+          "basin_hits": 86,
+          "delta_flat": true,
+          "angle_distance_deg": 55.37240789380215,
+          "four_parameter_distance_deg": 55.37240789380215,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.04565,
+          "value_refined": 0.04567386897355945,
+          "representative_point": [
+            25.224148036628357,
+            0.0,
+            90.0,
+            286.0
+          ],
+          "basin_hits": 151,
+          "delta_flat": true,
+          "angle_distance_deg": 42.58444049610415,
+          "four_parameter_distance_deg": 42.58444049610415,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.06163,
+          "value_refined": 0.06161793777334623,
+          "representative_point": [
+            0.0,
+            0.0,
+            45.00000229997438,
+            286.0
+          ],
+          "basin_hits": 55,
+          "delta_flat": true,
+          "angle_distance_deg": 34.736932523471545,
+          "four_parameter_distance_deg": 34.736932523471545,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.06173,
+          "value_refined": 0.0617715946243212,
+          "representative_point": [
+            44.99999508285551,
+            0.0,
+            90.0,
+            286.0
+          ],
+          "basin_hits": 81,
+          "delta_flat": true,
+          "angle_distance_deg": 43.36766521292811,
+          "four_parameter_distance_deg": 43.36766521292811,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.11781,
+          "value_refined": 0.11781722782785173,
+          "representative_point": [
+            5.083346453833337,
+            22.788717971812936,
+            65.15657278213331,
+            359.99969519773356
+          ],
+          "basin_hits": 23,
+          "delta_flat": false,
+          "angle_distance_deg": 35.52605377796724,
+          "four_parameter_distance_deg": 82.08565883510038,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.11792,
+          "value_refined": 0.11795228269352624,
+          "representative_point": [
+            22.867032567363115,
+            4.703459335161401,
+            22.864631591177314,
+            0.0
+          ],
+          "basin_hits": 76,
+          "delta_flat": false,
+          "angle_distance_deg": 28.53903091134036,
+          "four_parameter_distance_deg": 79.31252287853691,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12471,
+          "value_refined": 0.12471730804720707,
+          "representative_point": [
+            0.0,
+            23.70614623129451,
+            66.64922673775354,
+            286.0
+          ],
+          "basin_hits": 9,
+          "delta_flat": true,
+          "angle_distance_deg": 40.65714892738531,
+          "four_parameter_distance_deg": 40.65714892738531,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1247,
+          "value_refined": 0.12471750779475904,
+          "representative_point": [
+            90.0,
+            23.706719001128924,
+            66.64999440103061,
+            286.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 61.149391094395384,
+          "four_parameter_distance_deg": 61.149391094395384,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12475,
+          "value_refined": 0.1247889267934947,
+          "representative_point": [
+            0.0,
+            66.29351250542726,
+            66.6408979594481,
+            286.0
+          ],
+          "basin_hits": 13,
+          "delta_flat": true,
+          "angle_distance_deg": 68.95477305406696,
+          "four_parameter_distance_deg": 68.95477305406696,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12484,
+          "value_refined": 0.1248846303140288,
+          "representative_point": [
+            23.702236437041673,
+            0.0,
+            66.65451577075069,
+            286.0
+          ],
+          "basin_hits": 18,
+          "delta_flat": true,
+          "angle_distance_deg": 21.817838970435087,
+          "four_parameter_distance_deg": 21.817838970435087,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.12485,
+          "value_refined": 0.12488796857701887,
+          "representative_point": [
+            66.29760975805395,
+            0.0,
+            66.6548277634617,
+            286.0
+          ],
+          "basin_hits": 23,
+          "delta_flat": true,
+          "angle_distance_deg": 38.25419262516007,
+          "four_parameter_distance_deg": 38.25419262516007,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13184,
+          "value_refined": 0.13186364158213087,
+          "representative_point": [
+            23.88482657301905,
+            22.045930398649553,
+            66.11024509006732,
+            278.67592298983186
+          ],
+          "basin_hits": 60,
+          "delta_flat": false,
+          "angle_distance_deg": 23.69406356747397,
+          "four_parameter_distance_deg": 24.800216781116468,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13411,
+          "value_refined": 0.13411628877270168,
+          "representative_point": [
+            89.99998498543364,
+            44.991784989491926,
+            45.00001347254759,
+            286.0
+          ],
+          "basin_hits": 51,
+          "delta_flat": true,
+          "angle_distance_deg": 67.41701844710938,
+          "four_parameter_distance_deg": 67.41701844710938,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13413,
+          "value_refined": 0.13412081799617037,
+          "representative_point": [
+            0.0,
+            44.98811070538037,
+            45.00000224167047,
+            286.0
+          ],
+          "basin_hits": 44,
+          "delta_flat": true,
+          "angle_distance_deg": 49.584156811965045,
+          "four_parameter_distance_deg": 49.584156811965045,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.13422,
+          "value_refined": 0.1342703308736476,
+          "representative_point": [
+            44.99946605576682,
+            0.0,
+            44.99999991969843,
+            286.0
+          ],
+          "basin_hits": 87,
+          "delta_flat": true,
+          "angle_distance_deg": 14.991401672833804,
+          "four_parameter_distance_deg": 14.991401672833804,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.14318,
+          "value_refined": 0.14319799164362035,
+          "representative_point": [
+            23.43653827400882,
+            21.637291260233518,
+            45.00002865511595,
+            269.9999144969853
+          ],
+          "basin_hits": 23,
+          "delta_flat": false,
+          "angle_distance_deg": 16.934360303337467,
+          "four_parameter_distance_deg": 23.297538389002238,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.14323,
+          "value_refined": 0.14326000507316974,
+          "representative_point": [
+            44.999002240554134,
+            21.672042584263647,
+            66.58530029877416,
+            269.9873783867692
+          ],
+          "basin_hits": 14,
+          "delta_flat": false,
+          "angle_distance_deg": 24.72735890664535,
+          "four_parameter_distance_deg": 29.459231650308865,
+          "refinement_success": true
+        }
+      ],
+      "maximum": [
+        {
+          "value_level_discovery": 0.15396,
+          "value_refined": 0.15398360098434646,
+          "representative_point": [
+            22.95330084822757,
+            34.01280025536213,
+            22.99608189346732,
+            0.0
+          ],
+          "basin_hits": 2,
+          "delta_flat": false,
+          "angle_distance_deg": 37.91549058752097,
+          "four_parameter_distance_deg": 83.14796706169304,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15395,
+          "value_refined": 0.1539857229616336,
+          "representative_point": [
+            67.04626443678043,
+            34.005674052615376,
+            66.99565762896485,
+            1.5082522903391328e-05
+          ],
+          "basin_hits": 2,
+          "delta_flat": false,
+          "angle_distance_deg": 45.80521529546594,
+          "four_parameter_distance_deg": 87.02942020074363,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15883,
+          "value_refined": 0.15889970966988795,
+          "representative_point": [
+            0.0,
+            13.715780989009362,
+            76.27518395011352,
+            286.0
+          ],
+          "basin_hits": 2,
+          "delta_flat": true,
+          "angle_distance_deg": 43.371591728798435,
+          "four_parameter_distance_deg": 43.371591728798435,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15892,
+          "value_refined": 0.15900850727109658,
+          "representative_point": [
+            0.0,
+            76.28603225916716,
+            76.2748937828798,
+            286.0
+          ],
+          "basin_hits": 4,
+          "delta_flat": true,
+          "angle_distance_deg": 80.24219436425068,
+          "four_parameter_distance_deg": 80.24219436425068,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15893,
+          "value_refined": 0.1590088468077488,
+          "representative_point": [
+            90.0,
+            76.28629253133738,
+            76.27494093170168,
+            286.0
+          ],
+          "basin_hits": 5,
+          "delta_flat": true,
+          "angle_distance_deg": 92.33118413071776,
+          "four_parameter_distance_deg": 92.33118413071776,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15894,
+          "value_refined": 0.1590228449212717,
+          "representative_point": [
+            13.716626885404388,
+            0.0,
+            76.27433529912969,
+            286.0
+          ],
+          "basin_hits": 17,
+          "delta_flat": true,
+          "angle_distance_deg": 34.63942614392165,
+          "four_parameter_distance_deg": 34.63942614392165,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.15988,
+          "value_refined": 0.1599369615157285,
+          "representative_point": [
+            44.99921856507591,
+            35.78293909442204,
+            45.00108944259691,
+            0.0
+          ],
+          "basin_hits": 27,
+          "delta_flat": false,
+          "angle_distance_deg": 29.851481539138483,
+          "four_parameter_distance_deg": 79.79417867289271,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1599,
+          "value_refined": 0.15994407184784398,
+          "representative_point": [
+            35.91312328073601,
+            11.953962474337358,
+            35.88113472553991,
+            0.0
+          ],
+          "basin_hits": 76,
+          "delta_flat": false,
+          "angle_distance_deg": 13.87038745245158,
+          "four_parameter_distance_deg": 75.28869535382537,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.16907,
+          "value_refined": 0.16911492138120018,
+          "representative_point": [
+            0.0,
+            39.72076007132672,
+            17.74947983209208,
+            286.0
+          ],
+          "basin_hits": 6,
+          "delta_flat": true,
+          "angle_distance_deg": 55.397022958082665,
+          "four_parameter_distance_deg": 55.397022958082665,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.16909,
+          "value_refined": 0.16913806104870224,
+          "representative_point": [
+            90.0,
+            50.30176019945794,
+            72.25546429557326,
+            286.0
+          ],
+          "basin_hits": 2,
+          "delta_flat": true,
+          "angle_distance_deg": 74.02235406203076,
+          "four_parameter_distance_deg": 74.02235406203076,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1691,
+          "value_refined": 0.16914343570711493,
+          "representative_point": [
+            0.0,
+            50.301836828583234,
+            72.25538332771734,
+            286.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": true,
+          "angle_distance_deg": 58.25042098907487,
+          "four_parameter_distance_deg": 58.25042098907487,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.16921,
+          "value_refined": 0.16928975318011977,
+          "representative_point": [
+            39.72212167513652,
+            0.0,
+            72.2336865413462,
+            286.0
+          ],
+          "basin_hits": 22,
+          "delta_flat": true,
+          "angle_distance_deg": 25.46815134702538,
+          "four_parameter_distance_deg": 25.46815134702538,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17187,
+          "value_refined": 0.17188617018158955,
+          "representative_point": [
+            44.999960937587296,
+            35.26439594434803,
+            45.00000195051763,
+            270.00005016411177
+          ],
+          "basin_hits": 93,
+          "delta_flat": false,
+          "angle_distance_deg": 29.380166191757603,
+          "four_parameter_distance_deg": 33.45433544708722,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17249,
+          "value_refined": 0.1725260916594893,
+          "representative_point": [
+            0.0,
+            17.733717355187416,
+            39.634860300016435,
+            286.0
+          ],
+          "basin_hits": 2,
+          "delta_flat": true,
+          "angle_distance_deg": 35.911105677197746,
+          "four_parameter_distance_deg": 35.911105677197746,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17246,
+          "value_refined": 0.17253106550056194,
+          "representative_point": [
+            90.0,
+            17.73348641877241,
+            50.36526311193263,
+            286.0
+          ],
+          "basin_hits": 3,
+          "delta_flat": true,
+          "angle_distance_deg": 57.33947422466541,
+          "four_parameter_distance_deg": 57.33947422466541,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17252,
+          "value_refined": 0.17259933732942961,
+          "representative_point": [
+            0.0,
+            72.27169041873906,
+            50.36751887590782,
+            286.0
+          ],
+          "basin_hits": 12,
+          "delta_flat": true,
+          "angle_distance_deg": 71.9337621183355,
+          "four_parameter_distance_deg": 71.9337621183355,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17265,
+          "value_refined": 0.17270899095729317,
+          "representative_point": [
+            17.735685929942136,
+            0.0,
+            50.34931664953592,
+            286.0
+          ],
+          "basin_hits": 21,
+          "delta_flat": true,
+          "angle_distance_deg": 17.912602090640586,
+          "four_parameter_distance_deg": 17.912602090640586,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17833,
+          "value_refined": 0.17837761844074537,
+          "representative_point": [
+            13.255051995917016,
+            11.763468468878893,
+            52.718678295840874,
+            276.14366879341014
+          ],
+          "basin_hits": 147,
+          "delta_flat": false,
+          "angle_distance_deg": 20.723205185212652,
+          "four_parameter_distance_deg": 22.94773404940936,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.1783,
+          "value_refined": 0.17838258522788095,
+          "representative_point": [
+            14.940544680950378,
+            36.36615025528697,
+            75.31776028642247,
+            297.09833840081086
+          ],
+          "basin_hits": 145,
+          "delta_flat": false,
+          "angle_distance_deg": 42.43302817650498,
+          "four_parameter_distance_deg": 43.86040350346744,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.17832,
+          "value_refined": 0.17840821705512117,
+          "representative_point": [
+            37.162402153001125,
+            12.373326235294034,
+            77.3217965930586,
+            270.8242339255134
+          ],
+          "basin_hits": 276,
+          "delta_flat": false,
+          "angle_distance_deg": 28.721762633675375,
+          "four_parameter_distance_deg": 32.48451207472154,
+          "refinement_success": true
+        },
+        {
+          "value_level_discovery": 0.20119,
+          "value_refined": 0.20129285855793416,
+          "representative_point": [
+            13.884030727479445,
+            10.884719598905471,
+            76.11655671137736,
+            359.99999616184203
+          ],
+          "basin_hits": 156,
+          "delta_flat": false,
+          "angle_distance_deg": 33.413613168887686,
+          "four_parameter_distance_deg": 81.19402057388648,
+          "refinement_success": true
+        }
+      ]
+    },
+    "nearest_extremum_family": {
+      "minimum": {
+        "by_mixing_angles": {
+          "value_level_discovery": 0.13422,
+          "value_refined": 0.1342703308736476,
+          "representative_point": [
+            44.99946605576682,
+            0.0,
+            44.99999991969843,
+            286.0
+          ],
+          "basin_hits": 87,
+          "delta_flat": true,
+          "angle_distance_deg": 14.991401672833804,
+          "four_parameter_distance_deg": 14.991401672833804,
+          "refinement_success": true
+        },
+        "by_all_four_parameters": {
+          "value_level_discovery": 0.13422,
+          "value_refined": 0.1342703308736476,
+          "representative_point": [
+            44.99946605576682,
+            0.0,
+            44.99999991969843,
+            286.0
+          ],
+          "basin_hits": 87,
+          "delta_flat": true,
+          "angle_distance_deg": 14.991401672833804,
+          "four_parameter_distance_deg": 14.991401672833804,
+          "refinement_success": true
+        }
+      },
+      "maximum": {
+        "by_mixing_angles": {
+          "value_level_discovery": 0.1599,
+          "value_refined": 0.15994407184784398,
+          "representative_point": [
+            35.91312328073601,
+            11.953962474337358,
+            35.88113472553991,
+            0.0
+          ],
+          "basin_hits": 76,
+          "delta_flat": false,
+          "angle_distance_deg": 13.87038745245158,
+          "four_parameter_distance_deg": 75.28869535382537,
+          "refinement_success": true
+        },
+        "by_all_four_parameters": {
+          "value_level_discovery": 0.17265,
+          "value_refined": 0.17270899095729317,
+          "representative_point": [
+            17.735685929942136,
+            0.0,
+            50.34931664953592,
+            286.0
+          ],
+          "basin_hits": 21,
+          "delta_flat": true,
+          "angle_distance_deg": 17.912602090640586,
+          "four_parameter_distance_deg": 17.912602090640586,
+          "refinement_success": true
+        }
+      }
+    }
+  }
+]
