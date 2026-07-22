@@ -12,3 +12,7 @@ English notes.
 
 All four PDFs were checked with `pypdf`; their page counts are 6, 17, 20, and
 10 respectively, and their first-page titles match the citations above.
+
+The current NuFIT mixing-parameter best fits, marginal $3\sigma$ ranges,
+dataset choice, plotting convention, and source links are recorded in
+[`experimental_parameter_ranges.md`](experimental_parameter_ranges.md).

@@ -1,0 +1,606 @@
+{
+  "three_flavor_average": {
+    "NO": {
+      "initial_state_indices": [
+        0,
+        1,
+        2
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        44.99343922888653,
+        19.43853396697832,
+        45.007321330635236,
+        179.72776419252543
+      ],
+      "maximum_value": 0.48223714221464287,
+      "experimental_point_deg": [
+        33.76,
+        8.62,
+        43.29,
+        212.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.26,
+          8.95
+        ],
+        [
+          41.27,
+          49.86
+        ],
+        [
+          125.0,
+          365.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.45406548171582806,
+      "experimental_to_maximum_ratio": 0.9415813133566645,
+      "angle_distance_deg": 15.69012513195498,
+      "periodic_delta_distance_deg": 32.27223580747457,
+      "four_parameter_distance_deg": 35.88421980020813
+    },
+    "IO": {
+      "initial_state_indices": [
+        0,
+        1,
+        2
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        44.99329702571789,
+        19.469592454678896,
+        45.00690449775615,
+        179.9907734697766
+      ],
+      "maximum_value": 0.4822471656399811,
+      "experimental_point_deg": [
+        33.76,
+        8.65,
+        47.9,
+        274.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.32,
+          8.99
+        ],
+        [
+          41.51,
+          49.83
+        ],
+        [
+          203.0,
+          335.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.4575683392020079,
+      "experimental_to_maximum_ratio": 0.9488253572102961,
+      "angle_distance_deg": 15.862551640213828,
+      "periodic_delta_distance_deg": 94.0092265302234,
+      "four_parameter_distance_deg": 95.33810999463599
+    }
+  },
+  "nu_e": {
+    "NO": {
+      "initial_state_indices": [
+        0
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        32.616321997107036,
+        16.88732045767517,
+        86.69951741734585,
+        180.02630878045795
+      ],
+      "maximum_value": 0.5214175148457173,
+      "experimental_point_deg": [
+        33.76,
+        8.62,
+        43.29,
+        212.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.26,
+          8.95
+        ],
+        [
+          41.27,
+          49.86
+        ],
+        [
+          125.0,
+          365.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.4350468928880056,
+      "experimental_to_maximum_ratio": 0.8343541988932458,
+      "angle_distance_deg": 44.20455620556605,
+      "periodic_delta_distance_deg": 31.973691219542047,
+      "four_parameter_distance_deg": 54.55602367780911
+    },
+    "IO": {
+      "initial_state_indices": [
+        0
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        29.52086055852941,
+        53.63379463657061,
+        68.7378582110953,
+        360.0
+      ],
+      "maximum_value": 0.5213570395874404,
+      "experimental_point_deg": [
+        33.76,
+        8.65,
+        47.9,
+        274.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.32,
+          8.99
+        ],
+        [
+          41.51,
+          49.83
+        ],
+        [
+          203.0,
+          335.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.43823824711883325,
+      "experimental_to_maximum_ratio": 0.8405722256394953,
+      "angle_distance_deg": 49.75669219245892,
+      "periodic_delta_distance_deg": 86.0,
+      "four_parameter_distance_deg": 99.35657209231357
+    }
+  },
+  "nu_mu": {
+    "NO": {
+      "initial_state_indices": [
+        1
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        12.087446690760132,
+        12.334874130876099,
+        55.5828775042617,
+        359.7932800587421
+      ],
+      "maximum_value": 0.5210407254020519,
+      "experimental_point_deg": [
+        33.76,
+        8.62,
+        43.29,
+        212.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.26,
+          8.95
+        ],
+        [
+          41.27,
+          49.86
+        ],
+        [
+          125.0,
+          365.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.4754655310287299,
+      "experimental_to_maximum_ratio": 0.9125304565431911,
+      "angle_distance_deg": 25.191559977200296,
+      "periodic_delta_distance_deg": 147.79328005874208,
+      "four_parameter_distance_deg": 149.92487560310548
+    },
+    "IO": {
+      "initial_state_indices": [
+        1
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        12.125071823051442,
+        12.412952418715989,
+        55.54116031043882,
+        359.97998736577716
+      ],
+      "maximum_value": 0.5213498297807839,
+      "experimental_point_deg": [
+        33.76,
+        8.65,
+        47.9,
+        274.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.32,
+          8.99
+        ],
+        [
+          41.51,
+          49.83
+        ],
+        [
+          203.0,
+          335.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.4656942738379081,
+      "experimental_to_maximum_ratio": 0.8932471964817218,
+      "angle_distance_deg": 23.251177583448726,
+      "periodic_delta_distance_deg": 85.97998736577716,
+      "four_parameter_distance_deg": 89.0683753440932
+    }
+  },
+  "nu_tau": {
+    "NO": {
+      "initial_state_indices": [
+        2
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        5.633764723765587,
+        56.263456359712514,
+        21.69816237388736,
+        180.00529547284256
+      ],
+      "maximum_value": 0.5213385887170469,
+      "experimental_point_deg": [
+        33.76,
+        8.62,
+        43.29,
+        212.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.26,
+          8.95
+        ],
+        [
+          41.27,
+          49.86
+        ],
+        [
+          125.0,
+          365.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.4516840212307488,
+      "experimental_to_maximum_ratio": 0.8663928414397449,
+      "angle_distance_deg": 59.39016329987936,
+      "periodic_delta_distance_deg": 31.994704527157438,
+      "four_parameter_distance_deg": 67.46000751976274
+    },
+    "IO": {
+      "initial_state_indices": [
+        2
+      ],
+      "settings": {
+        "lmax_km": 200000.0,
+        "energy_gev": 1.0,
+        "amplitude_phase_factor": 2.0,
+        "discovery_steps": 601,
+        "refine_steps": 1201,
+        "plot_steps": 601,
+        "plot_resolution": 41,
+        "bounds_deg": [
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            360.0
+          ]
+        ]
+      },
+      "maximum_point_deg": [
+        77.87692878778961,
+        12.416852133227748,
+        34.459109912231014,
+        360.0
+      ],
+      "maximum_value": 0.5213570395874401,
+      "experimental_point_deg": [
+        33.76,
+        8.65,
+        47.9,
+        274.0
+      ],
+      "experimental_three_sigma_deg": [
+        [
+          32.54,
+          35.03
+        ],
+        [
+          8.32,
+          8.99
+        ],
+        [
+          41.51,
+          49.83
+        ],
+        [
+          203.0,
+          335.0
+        ]
+      ],
+      "experimental_reference": {
+        "source": "http://www.nu-fit.org/?q=node/309",
+        "table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+        "dataset": "IC24 with SK atmospheric data",
+        "box_interpretation": "Cartesian product of marginal 1D 3-sigma ranges"
+      },
+      "experimental_value": 0.46877249664928233,
+      "experimental_to_maximum_ratio": 0.899139094813472,
+      "angle_distance_deg": 46.27256322068174,
+      "periodic_delta_distance_deg": 86.0,
+      "four_parameter_distance_deg": 97.65833352567506
+    }
+  }
+}
