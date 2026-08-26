@@ -1,0 +1,38 @@
+# Python and local tooling
+__pycache__/
+*.pyc
+.venv/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*Notes.bib
+
+# Local renders, QA output, and scratch data
+tmp/
+/note_outputs/
+entropy/.qa*/
+entropy/.render*/
+entropy/.prd_render*/
+entropy/*_page-*.png
+entropy/*_page*.png
+entropy/qa_*.png
+entropy/render_*.png
+entropy/current_*.png
+entropy/final_render*.png
+entropy/prd_current*.png
+entropy/page11_latest.png
+entropy/audit_message.tmp
+
+# Keep only the release figures from the large figure directory.
+entropy/note_outputs/final/*
+!entropy/note_outputs/final/phase_averaged_resource_landscape.pdf
+!entropy/note_outputs/final/phase_averaged_resource_landscape.png
+
+# Superseded manuscript builds
+entropy/prd_observation_final*.pdf

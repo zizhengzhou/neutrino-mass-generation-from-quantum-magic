@@ -1,0 +1,2462 @@
+{
+  "schema_version": 1,
+  "description": "Fixed-delta_CP=180 degree qutrit-SRE slice audit. The free phase-Haar catalogue is an input; no catalogue regeneration or phase-based branch selection is performed.",
+  "catalogue": {
+    "path": "note_outputs\\phase_averaged_landscape_catalogue.json",
+    "sha256": "3114AC1A51B8A9DF1ABEE2564BA5E4AB8B4517EA994B3139978047E7D3679BEF",
+    "schema_version": 1
+  },
+  "scope": {
+    "functional": "complete 12-state qutrit stabilizer Renyi-2 entropy averaged over independent phase torus",
+    "fixed_delta_cp_deg": 180.0,
+    "optimized_coordinates": [
+      "theta12_deg",
+      "theta13_deg",
+      "theta23_deg"
+    ],
+    "angle_bounds_deg": [
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ],
+      [
+        0.0,
+        90.0
+      ]
+    ],
+    "strict_qutrit_family_count": 23,
+    "start_rule": "one representative point per strict interior qutrit maximum family; delta_CP replaced by 180 degrees",
+    "branch_rule": "among all multistart endpoints, select the endpoint with minimum Euclidean three-angle distance to the explicit family-12 angle orbit; value and source index are deterministic tie-breaks",
+    "target_family_index": 12,
+    "target_family_angle_orbit_deg": [
+      [
+        54.37779188939336,
+        12.552041470329316,
+        35.12145411778683
+      ],
+      [
+        35.62220811060664,
+        12.552041470329316,
+        54.87854588221317
+      ]
+    ],
+    "optimizer": "bounded L-BFGS-B maximizing qutrit_sre"
+  },
+  "quadrature": {
+    "levels_nodes_per_phase": [
+      61,
+      81,
+      101
+    ],
+    "total_torus_nodes": [
+      3721,
+      6561,
+      10201
+    ],
+    "average": "uniform tensor-product periodic trapezoidal rule over independent phi21 and phi31"
+  },
+  "convergence": [
+    {
+      "nodes_per_phase": 61,
+      "total_torus_nodes": 3721,
+      "multistart_count": 23,
+      "multistart_endpoints": [
+        {
+          "start_angles_deg": [
+            24.41293900386273,
+            32.90198566143349,
+            25.590050716025804
+          ],
+          "point_angles_deg": [
+            45.00020757115444,
+            36.3001194605414,
+            45.00006554175151
+          ],
+          "point_deg": [
+            45.00020757115444,
+            36.3001194605414,
+            45.00006554175151,
+            180.0
+          ],
+          "value": 0.4668574639897231,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 18,
+          "function_evaluations": 164,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 0,
+          "distance_to_target_family12_orbit_deg": 27.376947593560566,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            47.41381701839161,
+            64.2124964606528,
+            84.59300878638687
+          ],
+          "point_angles_deg": [
+            52.20157628292485,
+            65.52353789590505,
+            88.84614285728817
+          ],
+          "point_deg": [
+            52.20157628292485,
+            65.52353789590505,
+            88.84614285728817,
+            180.0
+          ],
+          "value": 0.4573238190924644,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 168,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 1,
+          "distance_to_target_family12_orbit_deg": 65.07420784626721,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            17.451451414843696,
+            20.377009796359918,
+            18.55397995280385
+          ],
+          "point_angles_deg": [
+            24.113237017458438,
+            23.704057850900874,
+            9.84274040842103
+          ],
+          "point_deg": [
+            24.113237017458438,
+            23.704057850900874,
+            9.84274040842103,
+            180.0
+          ],
+          "value": 0.4541488161924457,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 19,
+          "function_evaluations": 100,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 4,
+          "distance_to_target_family12_orbit_deg": 40.97955731519039,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            27.354117411633613,
+            54.80549451890709,
+            67.5492705307797
+          ],
+          "point_angles_deg": [
+            47.81407736529745,
+            63.82790997981127,
+            32.93091813783506
+          ],
+          "point_deg": [
+            47.81407736529745,
+            63.82790997981127,
+            32.93091813783506,
+            180.0
+          ],
+          "value": 0.4591129305983143,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 25,
+          "function_evaluations": 228,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 5,
+          "distance_to_target_family12_orbit_deg": 51.74065604179149,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            79.47051179375639,
+            36.34799745169357,
+            67.77858006155809
+          ],
+          "point_angles_deg": [
+            90.0,
+            36.907958474915795,
+            65.46355682072115
+          ],
+          "point_deg": [
+            90.0,
+            36.907958474915795,
+            65.46355682072115,
+            180.0
+          ],
+          "value": 0.45730686106126806,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 112,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 6,
+          "distance_to_target_family12_orbit_deg": 52.752209434724996,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99993666016251,
+            67.31151225172424,
+            44.9999626566256
+          ],
+          "point_angles_deg": [
+            44.999983281685715,
+            36.29978281759994,
+            44.99996120976365
+          ],
+          "point_deg": [
+            44.999983281685715,
+            36.29978281759994,
+            44.99996120976365,
+            180.0
+          ],
+          "value": 0.4668574640038599,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 18,
+          "function_evaluations": 152,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 7,
+          "distance_to_target_family12_orbit_deg": 27.376694755684053,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            61.18309219257899,
+            54.16340533685335,
+            60.85797070125899
+          ],
+          "point_angles_deg": [
+            45.00001779452756,
+            36.29974096390124,
+            45.00005525037217
+          ],
+          "point_deg": [
+            45.00001779452756,
+            36.29974096390124,
+            45.00005525037217,
+            180.0
+          ],
+          "value": 0.46685746400356154,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 19,
+          "function_evaluations": 124,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 8,
+          "distance_to_target_family12_orbit_deg": 27.376652879199963,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            49.38180786220764,
+            32.43113722804022,
+            77.53314606872779
+          ],
+          "point_angles_deg": [
+            53.09198179044073,
+            24.53650949746056,
+            90.0
+          ],
+          "point_deg": [
+            53.09198179044073,
+            24.53650949746056,
+            90.0,
+            180.0
+          ],
+          "value": 0.4573068610616562,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 124,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 9,
+          "distance_to_target_family12_orbit_deg": 41.01630170634306,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            68.22615972899725,
+            25.03165546067197,
+            15.158500170923961
+          ],
+          "point_angles_deg": [
+            75.46934686744952,
+            17.11428625419545,
+            18.053081900653762
+          ],
+          "point_deg": [
+            75.46934686744952,
+            17.11428625419545,
+            18.053081900653762,
+            180.0
+          ],
+          "value": 0.45911293067510395,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 160,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 10,
+          "distance_to_target_family12_orbit_deg": 27.513580265077813,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            14.139470027528745,
+            19.748438594028173,
+            26.96477333277723
+          ],
+          "point_angles_deg": [
+            9.579248009286433,
+            19.865140938512422,
+            27.299969761211713
+          ],
+          "point_deg": [
+            9.579248009286433,
+            19.865140938512422,
+            27.299969761211713,
+            180.0
+          ],
+          "value": 0.45414881617205777,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 10,
+          "function_evaluations": 128,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 11,
+          "distance_to_target_family12_orbit_deg": 38.630234991938224,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ],
+          "point_angles_deg": [
+            54.400212505157825,
+            11.770891211720642,
+            35.5998454511831
+          ],
+          "point_deg": [
+            54.400212505157825,
+            11.770891211720642,
+            35.5998454511831,
+            180.0
+          ],
+          "value": 0.46685746399918177,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 9,
+          "function_evaluations": 96,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 12,
+          "distance_to_target_family12_orbit_deg": 0.9162732553143277,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            13.308135572481268,
+            25.894333502023088,
+            23.036476742233425
+          ],
+          "point_angles_deg": [
+            9.58025205596953,
+            19.86560425200964,
+            27.300924290399443
+          ],
+          "point_deg": [
+            9.58025205596953,
+            19.86560425200964,
+            27.300924290399443,
+            180.0
+          ],
+          "value": 0.4541488161471011,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 15,
+          "function_evaluations": 108,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 13,
+          "distance_to_target_family12_orbit_deg": 38.62896437098076,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.00008544714116,
+            37.872922024336134,
+            44.99980977714076
+          ],
+          "point_angles_deg": [
+            44.99996844262773,
+            36.29996835797157,
+            45.0001103371037
+          ],
+          "point_deg": [
+            44.99996844262773,
+            36.29996835797157,
+            45.0001103371037,
+            180.0
+          ],
+          "value": 0.4668574639998329,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 108,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 14,
+          "distance_to_target_family12_orbit_deg": 27.376813348607843,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            65.21435815018513,
+            31.67779111521934,
+            73.66987048522518
+          ],
+          "point_angles_deg": [
+            65.88694201404661,
+            23.704010985974456,
+            80.15748127961855
+          ],
+          "point_deg": [
+            65.88694201404661,
+            23.704010985974456,
+            80.15748127961855,
+            180.0
+          ],
+          "value": 0.4541488161923429,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 20,
+          "function_evaluations": 172,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 15,
+          "distance_to_target_family12_orbit_deg": 40.9798135323979,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            37.8775013026427,
+            30.99163623465342,
+            1.0186088203428076
+          ],
+          "point_angles_deg": [
+            36.90803443948578,
+            24.536477257735182,
+            0.0
+          ],
+          "point_deg": [
+            36.90803443948578,
+            24.536477257735182,
+            0.0,
+            180.0
+          ],
+          "value": 0.4573068610622009,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 11,
+          "function_evaluations": 80,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 16,
+          "distance_to_target_family12_orbit_deg": 41.01628537360327,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99978066737861,
+            67.04466822664921,
+            45.00037379900076
+          ],
+          "point_angles_deg": [
+            54.40040464801926,
+            11.770700162755158,
+            35.599766793071346
+          ],
+          "point_deg": [
+            54.40040464801926,
+            11.770700162755158,
+            35.599766793071346,
+            180.0
+          ],
+          "value": 0.46685746400129274,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 19,
+          "function_evaluations": 140,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 18,
+          "distance_to_target_family12_orbit_deg": 0.9163997987298972,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            82.06357342367862,
+            53.098880414293944,
+            22.368549740975986
+          ],
+          "point_angles_deg": [
+            78.62288759573165,
+            67.67122665985043,
+            11.387300425708895
+          ],
+          "point_deg": [
+            78.62288759573165,
+            67.67122665985043,
+            11.387300425708895,
+            180.0
+          ],
+          "value": 0.45918730219411863,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 17,
+          "function_evaluations": 112,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 19,
+          "distance_to_target_family12_orbit_deg": 64.72448758580792,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            56.4362321818269,
+            68.23041079773479,
+            21.14090468205548
+          ],
+          "point_angles_deg": [
+            47.81443802384083,
+            63.82792326167474,
+            32.93098070269067
+          ],
+          "point_deg": [
+            47.81443802384083,
+            63.82792326167474,
+            32.93098070269067,
+            180.0
+          ],
+          "value": 0.4591129306005708,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 17,
+          "function_evaluations": 172,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 20,
+          "distance_to_target_family12_orbit_deg": 51.74062080441957,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.000915131493954,
+            34.9566751317563,
+            44.997522735991126
+          ],
+          "point_angles_deg": [
+            45.000557998074704,
+            36.30024817095963,
+            45.00092702709756
+          ],
+          "point_deg": [
+            45.000557998074704,
+            36.30024817095963,
+            45.00092702709756,
+            180.0
+          ],
+          "value": 0.4668574639338555,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 9,
+          "function_evaluations": 76,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 21,
+          "distance_to_target_family12_orbit_deg": 27.376963351594895,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            3.68894351459903,
+            38.00102128196007,
+            69.52858945973581
+          ],
+          "point_angles_deg": [
+            0.5966860506179866,
+            36.747117897491535,
+            65.88488198290524
+          ],
+          "point_deg": [
+            0.5966860506179866,
+            36.747117897491535,
+            65.88488198290524,
+            180.0
+          ],
+          "value": 0.4573238190910672,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 11,
+          "function_evaluations": 100,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 22,
+          "distance_to_target_family12_orbit_deg": 43.9696298966954,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.9454815220222632,
+            39.466842675961225,
+            65.7020705898639
+          ],
+          "point_angles_deg": [
+            0.596675565452422,
+            36.74691929288681,
+            65.88492127747445
+          ],
+          "point_deg": [
+            0.596675565452422,
+            36.74691929288681,
+            65.88492127747445,
+            180.0
+          ],
+          "value": 0.4573238190968928,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 12,
+          "function_evaluations": 92,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 23,
+          "distance_to_target_family12_orbit_deg": 43.96953879973674,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.0247381108695208,
+            50.890798278122034,
+            22.460363434918726
+          ],
+          "point_angles_deg": [
+            0.0,
+            67.00779941211896,
+            21.38834722326934
+          ],
+          "point_deg": [
+            0.0,
+            67.00779941211896,
+            21.38834722326934,
+            180.0
+          ],
+          "value": 0.45813414754054793,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 20,
+          "function_evaluations": 188,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 24,
+          "distance_to_target_family12_orbit_deg": 73.18445661413138,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99974210786126,
+            19.470809971875763,
+            45.00022612865537
+          ],
+          "point_angles_deg": [
+            44.999742102310144,
+            19.470810077346943,
+            45.00022620081986
+          ],
+          "point_deg": [
+            44.999742102310144,
+            19.470810077346943,
+            45.00022620081986,
+            180.0
+          ],
+          "value": 0.46265641230504223,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 8,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 29,
+          "distance_to_target_family12_orbit_deg": 15.277064591432794,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        }
+      ],
+      "selected_branch": {
+        "source_family_index": 12,
+        "point_angles_deg": [
+          54.400212505157825,
+          11.770891211720642,
+          35.5998454511831
+        ],
+        "point_deg": [
+          54.400212505157825,
+          11.770891211720642,
+          35.5998454511831,
+          180.0
+        ],
+        "value": 0.46685746399918177,
+        "distance_to_family12_orbit_deg": 0.9162732553143277,
+        "optimizer_success": true,
+        "iterations": 9,
+        "function_evaluations": 96,
+        "coordinate_drift_from_finest_deg": 0.00045969573787699,
+        "value_difference_from_finest": -7.981948435542563e-13
+      }
+    },
+    {
+      "nodes_per_phase": 81,
+      "total_torus_nodes": 6561,
+      "multistart_count": 23,
+      "multistart_endpoints": [
+        {
+          "start_angles_deg": [
+            24.41293900386273,
+            32.90198566143349,
+            25.590050716025804
+          ],
+          "point_angles_deg": [
+            45.00003158782032,
+            36.29975206514898,
+            45.00009854065937
+          ],
+          "point_deg": [
+            45.00003158782032,
+            36.29975206514898,
+            45.00009854065937,
+            180.0
+          ],
+          "value": 0.46685746400329614,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 21,
+          "function_evaluations": 132,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 0,
+          "distance_to_target_family12_orbit_deg": 27.376651613097998,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            47.41381701839161,
+            64.2124964606528,
+            84.59300878638687
+          ],
+          "point_angles_deg": [
+            52.20278550299968,
+            65.52346300155881,
+            88.84801442059991
+          ],
+          "point_deg": [
+            52.20278550299968,
+            65.52346300155881,
+            88.84801442059991,
+            180.0
+          ],
+          "value": 0.457323819091701,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 172,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 1,
+          "distance_to_target_family12_orbit_deg": 65.07543191162688,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            17.451451414843696,
+            20.377009796359918,
+            18.55397995280385
+          ],
+          "point_angles_deg": [
+            36.90802088723196,
+            24.536443251188427,
+            0.0
+          ],
+          "point_deg": [
+            36.90802088723196,
+            24.536443251188427,
+            0.0,
+            180.0
+          ],
+          "value": 0.4573068610618248,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "iterations": 15,
+          "function_evaluations": 160,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 4,
+          "distance_to_target_family12_orbit_deg": 41.01628120954926,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            27.354117411633613,
+            54.80549451890709,
+            67.5492705307797
+          ],
+          "point_angles_deg": [
+            47.81516885642625,
+            63.82848149317336,
+            32.93192430074003
+          ],
+          "point_deg": [
+            47.81516885642625,
+            63.82848149317336,
+            32.93192430074003,
+            180.0
+          ],
+          "value": 0.45911293064684233,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 37,
+          "function_evaluations": 344,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 5,
+          "distance_to_target_family12_orbit_deg": 51.741041382145475,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            79.47051179375639,
+            36.34799745169357,
+            67.77858006155809
+          ],
+          "point_angles_deg": [
+            90.0,
+            36.9080254371898,
+            65.46354770066054
+          ],
+          "point_deg": [
+            90.0,
+            36.9080254371898,
+            65.46354770066054,
+            180.0
+          ],
+          "value": 0.4573068610620074,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 152,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 6,
+          "distance_to_target_family12_orbit_deg": 52.752235105834146,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99993666016251,
+            67.31151225172424,
+            44.9999626566256
+          ],
+          "point_angles_deg": [
+            45.00012775077537,
+            36.299681130069295,
+            45.00046304162461
+          ],
+          "point_deg": [
+            45.00012775077537,
+            36.299681130069295,
+            45.00046304162461,
+            180.0
+          ],
+          "value": 0.4668574639913201,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 19,
+          "function_evaluations": 108,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 7,
+          "distance_to_target_family12_orbit_deg": 27.376491498945725,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            61.18309219257899,
+            54.16340533685335,
+            60.85797070125899
+          ],
+          "point_angles_deg": [
+            45.000031714497766,
+            36.29984632535007,
+            44.99986045930383
+          ],
+          "point_deg": [
+            45.000031714497766,
+            36.29984632535007,
+            44.99986045930383,
+            180.0
+          ],
+          "value": 0.46685746400173656,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 15,
+          "function_evaluations": 160,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 8,
+          "distance_to_target_family12_orbit_deg": 27.376696900432094,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            49.38180786220764,
+            32.43113722804022,
+            77.53314606872779
+          ],
+          "point_angles_deg": [
+            53.092002925914876,
+            24.5364895748465,
+            90.0
+          ],
+          "point_deg": [
+            53.092002925914876,
+            24.5364895748465,
+            90.0,
+            180.0
+          ],
+          "value": 0.45730686106188007,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 132,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 9,
+          "distance_to_target_family12_orbit_deg": 41.01630488728405,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            68.22615972899725,
+            25.03165546067197,
+            15.158500170923961
+          ],
+          "point_angles_deg": [
+            75.46952390735981,
+            17.1143442713869,
+            18.053357686014618
+          ],
+          "point_deg": [
+            75.46952390735981,
+            17.1143442713869,
+            18.053357686014618,
+            180.0
+          ],
+          "value": 0.4591129306744855,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 15,
+          "function_evaluations": 108,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 10,
+          "distance_to_target_family12_orbit_deg": 27.513554517192514,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            14.139470027528745,
+            19.748438594028173,
+            26.96477333277723
+          ],
+          "point_angles_deg": [
+            9.579344158556804,
+            19.865117505732787,
+            27.300081983229354
+          ],
+          "point_deg": [
+            9.579344158556804,
+            19.865117505732787,
+            27.300081983229354,
+            180.0
+          ],
+          "value": 0.4541488161799326,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 80,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 11,
+          "distance_to_target_family12_orbit_deg": 38.6300856192699,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ],
+          "point_angles_deg": [
+            54.400125694738456,
+            11.770669560911985,
+            35.59977769235557
+          ],
+          "point_deg": [
+            54.400125694738456,
+            11.770669560911985,
+            35.59977769235557,
+            180.0
+          ],
+          "value": 0.4668574640029642,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 9,
+          "function_evaluations": 88,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 12,
+          "distance_to_target_family12_orbit_deg": 0.916424738686105,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            13.308135572481268,
+            25.894333502023088,
+            23.036476742233425
+          ],
+          "point_angles_deg": [
+            9.580365046131194,
+            19.864917517908086,
+            27.300867237589646
+          ],
+          "point_deg": [
+            9.580365046131194,
+            19.864917517908086,
+            27.300867237589646,
+            180.0
+          ],
+          "value": 0.4541488161747745,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 120,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 13,
+          "distance_to_target_family12_orbit_deg": 38.62879891619909,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.00008544714116,
+            37.872922024336134,
+            44.99980977714076
+          ],
+          "point_angles_deg": [
+            44.99986369938201,
+            36.29984515578633,
+            44.99986637491284
+          ],
+          "point_deg": [
+            44.99986369938201,
+            36.29984515578633,
+            44.99986637491284,
+            180.0
+          ],
+          "value": 0.46685746400173944,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 124,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 14,
+          "distance_to_target_family12_orbit_deg": 27.3767555736934,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            65.21435815018513,
+            31.67779111521934,
+            73.66987048522518
+          ],
+          "point_angles_deg": [
+            65.88675396632541,
+            23.703860105607657,
+            80.15753627517981
+          ],
+          "point_deg": [
+            65.88675396632541,
+            23.703860105607657,
+            80.15753627517981,
+            180.0
+          ],
+          "value": 0.45414881619761865,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 15,
+          "function_evaluations": 244,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 15,
+          "distance_to_target_family12_orbit_deg": 40.979667519572985,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            37.8775013026427,
+            30.99163623465342,
+            1.0186088203428076
+          ],
+          "point_angles_deg": [
+            36.90800884019206,
+            24.53644412209239,
+            0.0
+          ],
+          "point_deg": [
+            36.90800884019206,
+            24.53644412209239,
+            0.0,
+            180.0
+          ],
+          "value": 0.4573068610618394,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 120,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 16,
+          "distance_to_target_family12_orbit_deg": 41.01628659512649,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99978066737861,
+            67.04466822664921,
+            45.00037379900076
+          ],
+          "point_angles_deg": [
+            44.99986121889387,
+            36.29947235861868,
+            44.99948617712905
+          ],
+          "point_deg": [
+            44.99986121889387,
+            36.29947235861868,
+            44.99948617712905,
+            180.0
+          ],
+          "value": 0.4668574639806899,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 152,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 18,
+          "distance_to_target_family12_orbit_deg": 27.376295856455226,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            82.06357342367862,
+            53.098880414293944,
+            22.368549740975986
+          ],
+          "point_angles_deg": [
+            78.61940289825402,
+            67.67117529098603,
+            11.384052398750612
+          ],
+          "point_deg": [
+            78.61940289825402,
+            67.67117529098603,
+            11.384052398750612,
+            180.0
+          ],
+          "value": 0.45918730243181194,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 30,
+          "function_evaluations": 240,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 19,
+          "distance_to_target_family12_orbit_deg": 64.72432972086526,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            56.4362321818269,
+            68.23041079773479,
+            21.14090468205548
+          ],
+          "point_angles_deg": [
+            47.8168029282949,
+            63.8284755301018,
+            32.93341187118762
+          ],
+          "point_deg": [
+            47.8168029282949,
+            63.8284755301018,
+            32.93341187118762,
+            180.0
+          ],
+          "value": 0.4591129306750603,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 21,
+          "function_evaluations": 168,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 20,
+          "distance_to_target_family12_orbit_deg": 51.740765310408335,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.000915131493954,
+            34.9566751317563,
+            44.997522735991126
+          ],
+          "point_angles_deg": [
+            44.99991762276048,
+            36.299842708953626,
+            44.99976117676352
+          ],
+          "point_deg": [
+            44.99991762276048,
+            36.299842708953626,
+            44.99976117676352,
+            180.0
+          ],
+          "value": 0.46685746400069544,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 10,
+          "function_evaluations": 92,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 21,
+          "distance_to_target_family12_orbit_deg": 27.37669702103251,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            3.68894351459903,
+            38.00102128196007,
+            69.52858945973581
+          ],
+          "point_angles_deg": [
+            0.5960635379291866,
+            36.74733215113924,
+            65.8844447458872
+          ],
+          "point_deg": [
+            0.5960635379291866,
+            36.74733215113924,
+            65.8844447458872,
+            180.0
+          ],
+          "value": 0.45732381909950115,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 12,
+          "function_evaluations": 80,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 22,
+          "distance_to_target_family12_orbit_deg": 43.97013423395943,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.9454815220222632,
+            39.466842675961225,
+            65.7020705898639
+          ],
+          "point_angles_deg": [
+            0.5965421441675912,
+            36.746962644190326,
+            65.88484250055953
+          ],
+          "point_deg": [
+            0.5965421441675912,
+            36.746962644190326,
+            65.88484250055953,
+            180.0
+          ],
+          "value": 0.4573238191022891,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 9,
+          "function_evaluations": 68,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 23,
+          "distance_to_target_family12_orbit_deg": 43.96964921685113,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.0247381108695208,
+            50.890798278122034,
+            22.460363434918726
+          ],
+          "point_angles_deg": [
+            0.0,
+            67.00786684619031,
+            21.388467674266057
+          ],
+          "point_deg": [
+            0.0,
+            67.00786684619031,
+            21.388467674266057,
+            180.0
+          ],
+          "value": 0.4581341475387359,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 17,
+          "function_evaluations": 144,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 24,
+          "distance_to_target_family12_orbit_deg": 73.18445167121257,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99974210786126,
+            19.470809971875763,
+            45.00022612865537
+          ],
+          "point_angles_deg": [
+            44.9997420856568,
+            19.470810060693598,
+            45.00022620081986
+          ],
+          "point_deg": [
+            44.9997420856568,
+            19.470810060693598,
+            45.00022620081986,
+            180.0
+          ],
+          "value": 0.4626564123050425,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 8,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 29,
+          "distance_to_target_family12_orbit_deg": 15.277064573668389,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        }
+      ],
+      "selected_branch": {
+        "source_family_index": 12,
+        "point_angles_deg": [
+          54.400125694738456,
+          11.770669560911985,
+          35.59977769235557
+        ],
+        "point_deg": [
+          54.400125694738456,
+          11.770669560911985,
+          35.59977769235557,
+          180.0
+        ],
+        "value": 0.4668574640029642,
+        "distance_to_family12_orbit_deg": 0.916424738686105,
+        "optimizer_success": true,
+        "iterations": 9,
+        "function_evaluations": 88,
+        "coordinate_drift_from_finest_deg": 0.00024206921912642577,
+        "value_difference_from_finest": 2.9842239790411895e-12
+      }
+    },
+    {
+      "nodes_per_phase": 101,
+      "total_torus_nodes": 10201,
+      "multistart_count": 23,
+      "multistart_endpoints": [
+        {
+          "start_angles_deg": [
+            24.41293900386273,
+            32.90198566143349,
+            25.590050716025804
+          ],
+          "point_angles_deg": [
+            36.908085504307735,
+            24.536505740099855,
+            0.0
+          ],
+          "point_deg": [
+            36.908085504307735,
+            24.536505740099855,
+            0.0,
+            180.0
+          ],
+          "value": 0.4573068610615354,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 27,
+          "function_evaluations": 172,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 0,
+          "distance_to_target_family12_orbit_deg": 41.01627194617173,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            47.41381701839161,
+            64.2124964606528,
+            84.59300878638687
+          ],
+          "point_angles_deg": [
+            52.202302739365194,
+            65.5235855559825,
+            88.84720456587634
+          ],
+          "point_deg": [
+            52.202302739365194,
+            65.5235855559825,
+            88.84720456587634,
+            180.0
+          ],
+          "value": 0.4573238191024276,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 112,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 1,
+          "distance_to_target_family12_orbit_deg": 65.07498592765191,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            17.451451414843696,
+            20.377009796359918,
+            18.55397995280385
+          ],
+          "point_angles_deg": [
+            36.908143638271795,
+            24.536541344712987,
+            0.0
+          ],
+          "point_deg": [
+            36.908143638271795,
+            24.536541344712987,
+            0.0,
+            180.0
+          ],
+          "value": 0.45730686105929563,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 19,
+          "function_evaluations": 140,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 4,
+          "distance_to_target_family12_orbit_deg": 41.016257588971015,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            27.354117411633613,
+            54.80549451890709,
+            67.5492705307797
+          ],
+          "point_angles_deg": [
+            47.814909665638424,
+            63.82798935316253,
+            32.931699310210846
+          ],
+          "point_deg": [
+            47.814909665638424,
+            63.82798935316253,
+            32.931699310210846,
+            180.0
+          ],
+          "value": 0.4591129306436018,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 22,
+          "function_evaluations": 164,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 5,
+          "distance_to_target_family12_orbit_deg": 51.740596058445334,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            79.47051179375639,
+            36.34799745169357,
+            67.77858006155809
+          ],
+          "point_angles_deg": [
+            90.0,
+            36.9081144753931,
+            65.46357686610354
+          ],
+          "point_deg": [
+            90.0,
+            36.9081144753931,
+            65.46357686610354,
+            180.0
+          ],
+          "value": 0.4573068610592694,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 96,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 6,
+          "distance_to_target_family12_orbit_deg": 52.75229299070595,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99993666016251,
+            67.31151225172424,
+            44.9999626566256
+          ],
+          "point_angles_deg": [
+            54.399730829299884,
+            11.770024669716685,
+            35.59950816200487
+          ],
+          "point_deg": [
+            54.399730829299884,
+            11.770024669716685,
+            35.59950816200487,
+            180.0
+          ],
+          "value": 0.46685746395638894,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 18,
+          "function_evaluations": 128,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 7,
+          "distance_to_target_family12_orbit_deg": 0.9168245539457673,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            61.18309219257899,
+            54.16340533685335,
+            60.85797070125899
+          ],
+          "point_angles_deg": [
+            45.00002795044429,
+            36.29968198668928,
+            45.000106870830066
+          ],
+          "point_deg": [
+            45.00002795044429,
+            36.29968198668928,
+            45.000106870830066,
+            180.0
+          ],
+          "value": 0.46685746400227274,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 17,
+          "function_evaluations": 140,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 8,
+          "distance_to_target_family12_orbit_deg": 27.37658657218481,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            49.38180786220764,
+            32.43113722804022,
+            77.53314606872779
+          ],
+          "point_angles_deg": [
+            53.091841753210765,
+            24.536453523705227,
+            90.0
+          ],
+          "point_deg": [
+            53.091841753210765,
+            24.536453523705227,
+            90.0,
+            180.0
+          ],
+          "value": 0.45730686105880913,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 132,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 9,
+          "distance_to_target_family12_orbit_deg": 41.01622570666045,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            68.22615972899725,
+            25.03165546067197,
+            15.158500170923961
+          ],
+          "point_angles_deg": [
+            75.46925252826443,
+            17.114328615619897,
+            18.05321100478092
+          ],
+          "point_deg": [
+            75.46925252826443,
+            17.114328615619897,
+            18.05321100478092,
+            180.0
+          ],
+          "value": 0.45911293067245407,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 80,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 10,
+          "distance_to_target_family12_orbit_deg": 27.51343487901511,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            14.139470027528745,
+            19.748438594028173,
+            26.96477333277723
+          ],
+          "point_angles_deg": [
+            9.580246686826179,
+            19.86496092304082,
+            27.300922991468866
+          ],
+          "point_deg": [
+            9.580246686826179,
+            19.86496092304082,
+            27.300922991468866,
+            180.0
+          ],
+          "value": 0.45414881618450825,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 14,
+          "function_evaluations": 136,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 11,
+          "distance_to_target_family12_orbit_deg": 38.6288471226313,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ],
+          "point_angles_deg": [
+            54.40018840660425,
+            11.770480878308936,
+            35.5996396213447
+          ],
+          "point_deg": [
+            54.40018840660425,
+            11.770480878308936,
+            35.5996396213447,
+            180.0
+          ],
+          "value": 0.46685746399997996,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 9,
+          "function_evaluations": 104,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 12,
+          "distance_to_target_family12_orbit_deg": 0.9165151056012749,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            13.308135572481268,
+            25.894333502023088,
+            23.036476742233425
+          ],
+          "point_angles_deg": [
+            9.579852827082638,
+            19.86494083773319,
+            27.300442690669758
+          ],
+          "point_deg": [
+            9.579852827082638,
+            19.86494083773319,
+            27.300442690669758,
+            180.0
+          ],
+          "value": 0.45414881619579467,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 136,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 13,
+          "distance_to_target_family12_orbit_deg": 38.62945173717177,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.00008544714116,
+            37.872922024336134,
+            44.99980977714076
+          ],
+          "point_angles_deg": [
+            45.0002591675827,
+            36.29934891545534,
+            45.00036892927512
+          ],
+          "point_deg": [
+            45.0002591675827,
+            36.29934891545534,
+            45.00036892927512,
+            180.0
+          ],
+          "value": 0.46685746397744465,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 11,
+          "function_evaluations": 84,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 14,
+          "distance_to_target_family12_orbit_deg": 27.376282297531638,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            65.21435815018513,
+            31.67779111521934,
+            73.66987048522518
+          ],
+          "point_angles_deg": [
+            65.88692152671749,
+            23.70364690155335,
+            80.15781910857075
+          ],
+          "point_deg": [
+            65.88692152671749,
+            23.70364690155335,
+            80.15781910857075,
+            180.0
+          ],
+          "value": 0.4541488161901143,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 136,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 15,
+          "distance_to_target_family12_orbit_deg": 40.979907719586976,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            37.8775013026427,
+            30.99163623465342,
+            1.0186088203428076
+          ],
+          "point_angles_deg": [
+            36.908129895026434,
+            24.53647827341158,
+            0.0
+          ],
+          "point_deg": [
+            36.908129895026434,
+            24.53647827341158,
+            0.0,
+            180.0
+          ],
+          "value": 0.4573068610605303,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 80,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 16,
+          "distance_to_target_family12_orbit_deg": 41.016245013802845,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99978066737861,
+            67.04466822664921,
+            45.00037379900076
+          ],
+          "point_angles_deg": [
+            44.99994026730942,
+            36.29969273716393,
+            44.99983520048663
+          ],
+          "point_deg": [
+            44.99994026730942,
+            36.29969273716393,
+            44.99983520048663,
+            180.0
+          ],
+          "value": 0.4668574640016574,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 16,
+          "function_evaluations": 124,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 18,
+          "distance_to_target_family12_orbit_deg": 27.376585881954952,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            82.06357342367862,
+            53.098880414293944,
+            22.368549740975986
+          ],
+          "point_angles_deg": [
+            78.61320740084025,
+            67.6716625399629,
+            11.378834970758591
+          ],
+          "point_deg": [
+            78.61320740084025,
+            67.6716625399629,
+            11.378834970758591,
+            180.0
+          ],
+          "value": 0.4591873022681373,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 23,
+          "function_evaluations": 156,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 19,
+          "distance_to_target_family12_orbit_deg": 64.72433820313118,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            56.4362321818269,
+            68.23041079773479,
+            21.14090468205548
+          ],
+          "point_angles_deg": [
+            47.81620428875673,
+            63.828347000097594,
+            32.93296103473167
+          ],
+          "point_deg": [
+            47.81620428875673,
+            63.828347000097594,
+            32.93296103473167,
+            180.0
+          ],
+          "value": 0.459112930675595,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 13,
+          "function_evaluations": 116,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 20,
+          "distance_to_target_family12_orbit_deg": 51.74073291515644,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            45.000915131493954,
+            34.9566751317563,
+            44.997522735991126
+          ],
+          "point_angles_deg": [
+            44.9995220055949,
+            36.29980676960021,
+            44.99936351380199
+          ],
+          "point_deg": [
+            44.9995220055949,
+            36.29980676960021,
+            44.99936351380199,
+            180.0
+          ],
+          "value": 0.46685746397467154,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 10,
+          "function_evaluations": 76,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 21,
+          "distance_to_target_family12_orbit_deg": 27.376657881459902,
+          "nearest_target_family12_angle_deg": [
+            54.37779188939336,
+            12.552041470329316,
+            35.12145411778683
+          ]
+        },
+        {
+          "start_angles_deg": [
+            3.68894351459903,
+            38.00102128196007,
+            69.52858945973581
+          ],
+          "point_angles_deg": [
+            0.5964587399108425,
+            36.746990154761754,
+            65.88476471475569
+          ],
+          "point_deg": [
+            0.5964587399108425,
+            36.746990154761754,
+            65.88476471475569,
+            180.0
+          ],
+          "value": 0.4573238191047712,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 11,
+          "function_evaluations": 84,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 22,
+          "distance_to_target_family12_orbit_deg": 43.969711322806404,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.9454815220222632,
+            39.466842675961225,
+            65.7020705898639
+          ],
+          "point_angles_deg": [
+            0.5964956474404948,
+            36.74689366579171,
+            65.88475284056106
+          ],
+          "point_deg": [
+            0.5964956474404948,
+            36.74689366579171,
+            65.88475284056106,
+            180.0
+          ],
+          "value": 0.45732381910082676,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 11,
+          "function_evaluations": 96,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 23,
+          "distance_to_target_family12_orbit_deg": 43.969625856068525,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            1.0247381108695208,
+            50.890798278122034,
+            22.460363434918726
+          ],
+          "point_angles_deg": [
+            0.0,
+            67.00780162142033,
+            21.388480914502175
+          ],
+          "point_deg": [
+            0.0,
+            67.00780162142033,
+            21.388480914502175,
+            180.0
+          ],
+          "value": 0.45813414753704435,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "iterations": 19,
+          "function_evaluations": 112,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 24,
+          "distance_to_target_family12_orbit_deg": 73.18439707922738,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        },
+        {
+          "start_angles_deg": [
+            44.99974210786126,
+            19.470809971875763,
+            45.00022612865537
+          ],
+          "point_angles_deg": [
+            44.99974209675903,
+            19.470810066244713,
+            45.00022620081986
+          ],
+          "point_deg": [
+            44.99974209675903,
+            19.470810066244713,
+            45.00022620081986,
+            180.0
+          ],
+          "value": 0.46265641230504345,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 8,
+          "max_constraint_violation_deg": 0.0,
+          "source_family_index": 29,
+          "distance_to_target_family12_orbit_deg": 15.277064582997301,
+          "nearest_target_family12_angle_deg": [
+            35.62220811060664,
+            12.552041470329316,
+            54.87854588221317
+          ]
+        }
+      ],
+      "selected_branch": {
+        "source_family_index": 12,
+        "point_angles_deg": [
+          54.40018840660425,
+          11.770480878308936,
+          35.5996396213447
+        ],
+        "point_deg": [
+          54.40018840660425,
+          11.770480878308936,
+          35.5996396213447,
+          180.0
+        ],
+        "value": 0.46685746399997996,
+        "distance_to_family12_orbit_deg": 0.9165151056012749,
+        "optimizer_success": true,
+        "iterations": 9,
+        "function_evaluations": 104,
+        "coordinate_drift_from_finest_deg": 0.0,
+        "value_difference_from_finest": 0.0
+      }
+    }
+  ],
+  "selected_branch": {
+    "source_family_index_at_finest": 12,
+    "point_angles_deg": [
+      54.40018840660425,
+      11.770480878308936,
+      35.5996396213447
+    ],
+    "point_deg": [
+      54.40018840660425,
+      11.770480878308936,
+      35.5996396213447,
+      180.0
+    ],
+    "value": 0.46685746399997996,
+    "reflection_orbit_deg": [
+      [
+        54.40018840660425,
+        11.770480878308936,
+        35.5996396213447,
+        180.0
+      ],
+      [
+        35.59981159339575,
+        11.770480878308936,
+        54.4003603786553,
+        180.0
+      ]
+    ],
+    "reflection_orbit_values": [
+      0.46685746399997996,
+      0.4668574639999793
+    ],
+    "reflection_orbit_value_residual": 6.661338147750939e-16,
+    "distance_to_family12_orbit_deg": 0.9165151056012749,
+    "local_derivatives_3d": {
+      "finite_difference_steps_deg": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "gradient_per_degree": [
+        -2.479461080895362e-10,
+        2.55031620821633e-08,
+        2.3143238714329328e-08
+      ],
+      "gradient_norm_per_degree": 3.443954488157531e-08,
+      "hessian_per_degree2": [
+        [
+          -0.0001800197466095277,
+          4.056683305247999e-05,
+          4.671947100021168e-06
+        ],
+        [
+          4.056683305247999e-05,
+          -0.00018648504809815059,
+          4.721309222049941e-05
+        ],
+        [
+          4.671947100021168e-06,
+          4.721309222049941e-05,
+          -0.00024153799529913478
+        ]
+      ],
+      "hessian_eigenvalues_per_degree2": [
+        -0.00027194950076359,
+        -0.0002060048270411627,
+        -0.0001300884622020604
+      ],
+      "negative_definite_hessian": true,
+      "stationary_gradient_pass": true,
+      "hessian_sign_pass": true
+    },
+    "random_direction_validation_3d": {
+      "seed": 20260826,
+      "checks": [
+        {
+          "radius_deg": 0.01,
+          "directions": 64,
+          "largest_neighbor_minus_center": -6.348592318516921e-09,
+          "smallest_neighbor_minus_center": -1.355905748789965e-08,
+          "all_neighbors_lower": true,
+          "pass_at_tolerance": true
+        },
+        {
+          "radius_deg": 0.05,
+          "directions": 64,
+          "largest_neighbor_minus_center": -1.636093643897496e-07,
+          "smallest_neighbor_minus_center": -3.396848656800344e-07,
+          "all_neighbors_lower": true,
+          "pass_at_tolerance": true
+        },
+        {
+          "radius_deg": 0.2,
+          "directions": 64,
+          "largest_neighbor_minus_center": -2.632758572929106e-06,
+          "smallest_neighbor_minus_center": -5.441195599698023e-06,
+          "all_neighbors_lower": true,
+          "pass_at_tolerance": true
+        }
+      ]
+    }
+  },
+  "nufit_comparison": {
+    "source": "NuFIT 6.1 IC24 with SK atmospheric data",
+    "three_angle_distances_to_selected_reflection_orbit": {
+      "NO": {
+        "reference_angles_deg": [
+          33.76,
+          8.62,
+          43.29
+        ],
+        "nearest_reflection_orbit_point_deg": [
+          35.59981159339575,
+          11.770480878308936,
+          54.4003603786553
+        ],
+        "d3_deg": 11.69403883213055
+      },
+      "IO": {
+        "reference_angles_deg": [
+          33.76,
+          8.65,
+          47.9
+        ],
+        "nearest_reflection_orbit_point_deg": [
+          35.59981159339575,
+          11.770480878308936,
+          54.4003603786553
+        ],
+        "d3_deg": 7.441571921541632
+      }
+    },
+    "phase_interval_membership": {
+      "NO": {
+        "best_fit_deg": 212.0,
+        "one_sigma_interval_deg": [
+          176.0,
+          238.0
+        ],
+        "three_sigma_interval_deg": [
+          125.0,
+          365.0
+        ],
+        "fixed_delta_deg": 180.0,
+        "inside_one_sigma": true,
+        "inside_three_sigma": true,
+        "distance_to_one_sigma_interval_deg": 0.0,
+        "distance_to_three_sigma_interval_deg": 0.0
+      },
+      "IO": {
+        "best_fit_deg": 274.0,
+        "one_sigma_interval_deg": [
+          249.0,
+          296.0
+        ],
+        "three_sigma_interval_deg": [
+          203.0,
+          335.0
+        ],
+        "fixed_delta_deg": 180.0,
+        "inside_one_sigma": false,
+        "inside_three_sigma": false,
+        "distance_to_one_sigma_interval_deg": 69.0,
+        "distance_to_three_sigma_interval_deg": 23.0
+      }
+    }
+  },
+  "checks": {
+    "pmns_unitarity_max_abs_residual": 2.220446049250313e-16,
+    "optimizer_success_all_levels": true,
+    "selected_gradient_pass": true,
+    "selected_hessian_sign_pass": true,
+    "selected_random_direction_pass": true
+  },
+  "interpretation": "This is a maximum of the explicitly specified three-dimensional CP-conserving slice. It is an independent fixed-phase comparison, not a second estimate of delta_CP from the unconstrained four-dimensional landscape."
+}

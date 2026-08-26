@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "parameter_order": [
+    "theta12_deg",
+    "theta13_deg",
+    "theta23_deg",
+    "delta_cp_deg"
+  ],
+  "method": {
+    "average": "uniform Haar average over independent phi21 and phi31 in [0, 2pi)",
+    "quadrature": "tensor-product periodic trapezoidal rule; endpoint excluded",
+    "nodes_per_phase": 101,
+    "total_torus_nodes": 10201,
+    "ordering_dependence": "none: independent torus phases remove all mass-splitting and NO/IO inputs",
+    "qutrit_average": "mean over torus nodes and all 12 stabilizer initial states",
+    "nonlocal_average": "mean over torus nodes and all 9 ordered flavor transitions"
+  },
+  "convergence": {
+    "levels": [
+      {
+        "nodes_per_phase": 61,
+        "total_torus_nodes": 3721,
+        "qutrit": {
+          "point_deg": [
+            35.622193606873175,
+            12.55198849854547,
+            54.87847648168271,
+            215.95945718609107
+          ],
+          "value": 0.46757876629965023,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 10,
+          "function_evaluations": 225,
+          "coordinate_drift_from_finest_deg": 2.4335099278362457e-08,
+          "value_difference_from_finest": 5.551115123125783e-17
+        },
+        "nonlocal": {
+          "point_deg": [
+            35.90306206553739,
+            11.984343924152531,
+            54.09693744910155,
+            180.0
+          ],
+          "value": 0.15988436090037542,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 10,
+          "function_evaluations": 44,
+          "phase_constraint": "delta_cp = 180 deg, an exact reflection-symmetry section",
+          "coordinate_drift_from_finest_deg": 3.298425115819201e-10,
+          "value_difference_from_finest": -2.7755575615628914e-17
+        }
+      },
+      {
+        "nodes_per_phase": 81,
+        "total_torus_nodes": 6561,
+        "qutrit": {
+          "point_deg": [
+            35.622193604892814,
+            12.551988478741846,
+            54.8784764717809,
+            215.95945717618926
+          ],
+          "value": 0.4675787662996501,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 15,
+          "coordinate_drift_from_finest_deg": 0.0,
+          "value_difference_from_finest": -5.551115123125783e-17
+        },
+        "nonlocal": {
+          "point_deg": [
+            35.90306206553739,
+            11.9843439239193,
+            54.09693744886832,
+            180.0
+          ],
+          "value": 0.15988436090037544,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 12,
+          "phase_constraint": "delta_cp = 180 deg, an exact reflection-symmetry section",
+          "coordinate_drift_from_finest_deg": 0.0,
+          "value_difference_from_finest": 0.0
+        }
+      },
+      {
+        "nodes_per_phase": 101,
+        "total_torus_nodes": 10201,
+        "qutrit": {
+          "point_deg": [
+            35.622193604892814,
+            12.551988478741846,
+            54.8784764717809,
+            215.95945717618926
+          ],
+          "value": 0.4675787662996502,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 1,
+          "function_evaluations": 80,
+          "coordinate_drift_from_finest_deg": 0.0,
+          "value_difference_from_finest": 0.0
+        },
+        "nonlocal": {
+          "point_deg": [
+            35.90306206553739,
+            11.9843439239193,
+            54.09693744886832,
+            180.0
+          ],
+          "value": 0.15988436090037544,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "iterations": 0,
+          "function_evaluations": 4,
+          "phase_constraint": "delta_cp = 180 deg, an exact reflection-symmetry section",
+          "coordinate_drift_from_finest_deg": 0.0,
+          "value_difference_from_finest": 0.0
+        }
+      }
+    ],
+    "qutrit_max_abs_value_change": 5.551115123125783e-17,
+    "nonlocal_max_abs_value_change": 2.7755575615628914e-17
+  },
+  "qutrit_sre": {
+    "definition": "M2 = -log_3[(1/3) sum_P |<psi|P|psi>|^4]",
+    "representative_local_maximum": {
+      "point_deg": [
+        35.622193604892814,
+        12.551988478741846,
+        54.8784764717809,
+        215.95945717618926
+      ],
+      "value": 0.4675787662996502,
+      "derivatives": {
+        "finite_difference_steps_deg": [
+          0.02,
+          0.02,
+          0.02,
+          0.05
+        ],
+        "gradient_per_degree": [
+          2.6900565108789465e-10,
+          2.0017501545233074e-09,
+          1.8102561116783988e-09,
+          -1.709560271123678e-10
+        ],
+        "gradient_norm_per_degree": 2.717649880784195e-09,
+        "hessian_per_degree2": [
+          [
+            -0.00018191515807619574,
+            -5.483847469872627e-05,
+            3.9159048365045024e-05,
+            1.000241403592561e-06
+          ],
+          [
+            -5.483847469872627e-05,
+            -0.00021258735702356368,
+            1.6708435676693334e-06,
+            -3.4943162391387617e-06
+          ],
+          [
+            3.9159048365045024e-05,
+            1.6708435676693334e-06,
+            -0.0002374004544336561,
+            7.5088336104478515e-06
+          ],
+          [
+            1.000241403592561e-06,
+            -3.4943162391387617e-06,
+            7.5088336104478515e-06,
+            -3.2636966684762565e-06
+          ]
+        ],
+        "hessian_eigenvalues_per_degree2": [
+          -0.00027481551605183297,
+          -0.00022597863864237382,
+          -0.00013146839357713362,
+          -2.9041179305516174e-06
+        ],
+        "negative_definite_hessian": true
+      },
+      "random_direction_validation": {
+        "seed": 20260826,
+        "checks": [
+          {
+            "radius_deg": 0.01,
+            "directions": 32,
+            "largest_neighbor_minus_center": -2.03614464178159e-09
+          },
+          {
+            "radius_deg": 0.05,
+            "directions": 32,
+            "largest_neighbor_minus_center": -6.332284696597412e-09
+          },
+          {
+            "radius_deg": 0.2,
+            "directions": 32,
+            "largest_neighbor_minus_center": -8.331243330772509e-07
+          }
+        ]
+      }
+    },
+    "conjugate_phase_orbit": [
+      {
+        "point_deg": [
+          35.622193604892814,
+          12.551988478741846,
+          54.8784764717809,
+          215.95945717618926
+        ],
+        "value": 0.4675787662996502
+      },
+      {
+        "point_deg": [
+          35.622193604892814,
+          12.551988478741846,
+          54.8784764717809,
+          144.04054282381074
+        ],
+        "value": 0.46757876629965006
+      }
+    ],
+    "conjugation_value_residual": 1.1102230246251565e-16,
+    "fixed_angle_phase_cross_section": {
+      "points": 361,
+      "phase_range_deg": [
+        0.0,
+        360.0
+      ],
+      "peak_phases_deg": [
+        144.04054282381074,
+        215.95945717618926
+      ],
+      "minimum_value": 0.45167969018271714,
+      "maximum_value": 0.4675787662996502,
+      "nufit_comparison": {
+        "NO": {
+          "reference_deg": 212.0,
+          "nearest_peak_deg": 215.95945717618926,
+          "distance_deg": 3.959457176189261,
+          "reference_phase_value_at_fixed_peak_angles": 0.46755368958313415,
+          "reference_phase_to_peak_ratio": 0.9999463690006403,
+          "nufit_one_sigma_interval_deg": [
+            176.0,
+            238.0
+          ],
+          "nufit_three_sigma_interval_deg": [
+            125.0,
+            365.0
+          ],
+          "nearest_peak_inside_one_sigma": true,
+          "nearest_peak_inside_three_sigma": true,
+          "nearest_peak_distance_to_one_sigma_deg": 0.0,
+          "nearest_peak_distance_to_three_sigma_deg": 0.0
+        },
+        "IO": {
+          "reference_deg": 274.0,
+          "nearest_peak_deg": 215.95945717618926,
+          "distance_deg": 58.04054282381074,
+          "reference_phase_value_at_fixed_peak_angles": 0.46510478313186515,
+          "reference_phase_to_peak_ratio": 0.9947089488529093,
+          "nufit_one_sigma_interval_deg": [
+            249.0,
+            296.0
+          ],
+          "nufit_three_sigma_interval_deg": [
+            203.0,
+            335.0
+          ],
+          "nearest_peak_inside_one_sigma": false,
+          "nearest_peak_inside_three_sigma": true,
+          "nearest_peak_distance_to_one_sigma_deg": 33.04054282381074,
+          "nearest_peak_distance_to_three_sigma_deg": 0.0
+        }
+      }
+    }
+  },
+  "encoded_nonlocal": {
+    "definition": "mean[-ln(1 + 4 p(p-1)(1-2p)^2)] over transition probabilities",
+    "representative_local_maximum": {
+      "point_deg": [
+        35.90306206553739,
+        11.9843439239193,
+        54.09693744886832,
+        180.0
+      ],
+      "value": 0.15988436090037544,
+      "derivatives": {
+        "finite_difference_steps_deg": [
+          0.02,
+          0.02,
+          0.02,
+          0.05
+        ],
+        "gradient_per_degree": [
+          2.1987307807780354e-09,
+          -1.0447434584115456e-09,
+          -1.8853606176261195e-09,
+          2.7755575615628914e-16
+        ],
+        "gradient_norm_per_degree": 3.0790405321674682e-09,
+        "hessian_per_degree2": [
+          [
+            -0.00025794149711988457,
+            8.889591875116398e-06,
+            0.0001285403977875632,
+            -6.938893903907228e-15
+          ],
+          [
+            8.889591875116398e-06,
+            -0.00045019758601605453,
+            -8.698463511980226e-05,
+            0.0
+          ],
+          [
+            0.0001285403977875632,
+            -8.698463511980226e-05,
+            -0.0003132470035444035,
+            -6.938893903907228e-15
+          ],
+          [
+            -6.938893903907228e-15,
+            0.0,
+            -6.938893903907228e-15,
+            -2.872411808407804e-06
+          ]
+        ],
+        "hessian_eigenvalues_per_degree2": [
+          -0.0005126808763133359,
+          -0.0003626096189609718,
+          -0.00014609559140603477,
+          -2.872411808407804e-06
+        ],
+        "negative_definite_hessian": true
+      },
+      "random_direction_validation": {
+        "seed": 20260827,
+        "checks": [
+          {
+            "radius_deg": 0.01,
+            "directions": 32,
+            "largest_neighbor_minus_center": -6.426429000061518e-09
+          },
+          {
+            "radius_deg": 0.05,
+            "directions": 32,
+            "largest_neighbor_minus_center": -3.6460305635754864e-08
+          },
+          {
+            "radius_deg": 0.2,
+            "directions": 32,
+            "largest_neighbor_minus_center": -1.2479960467826068e-07
+          }
+        ]
+      }
+    },
+    "exact_symmetry_suborbit": [
+      {
+        "point_deg": [
+          35.90306206553739,
+          11.9843439239193,
+          54.09693744886832,
+          180.0
+        ],
+        "value": 0.15988436090037544
+      },
+      {
+        "point_deg": [
+          35.90306206553739,
+          11.9843439239193,
+          35.90306255113168,
+          0.0
+        ],
+        "value": 0.15988436090037544
+      },
+      {
+        "point_deg": [
+          54.09693793446261,
+          11.9843439239193,
+          54.09693744886832,
+          0.0
+        ],
+        "value": 0.15988436090037544
+      },
+      {
+        "point_deg": [
+          54.09693793446261,
+          11.9843439239193,
+          35.90306255113168,
+          180.0
+        ],
+        "value": 0.15988436090037544
+      }
+    ],
+    "symmetry_generators": [
+      "(theta23, delta) -> (90 deg - theta23, delta + 180 deg)",
+      "(theta12, delta) -> (90 deg - theta12, delta + 180 deg)"
+    ],
+    "orbit_value_residual": 0.0
+  },
+  "cross_functional_comparison": {
+    "qutrit_minus_nonlocal_angles_deg": [
+      -0.2808684606445766,
+      0.5676445548225466,
+      0.7815390229125825
+    ],
+    "d3_deg": 1.0059377103676426
+  },
+  "benchmarks_and_invariants": {
+    "zero_phase_stabilizer": {
+      "max_abs_m2": 8.084548378544881e-16,
+      "max_pauli_purity_sum_residual_from_3": 1.3322676295501878e-15
+    },
+    "identity_evolution_nonlocal_value": 0.0,
+    "probability_normalization": {
+      "max_row_sum_residual": 6.661338147750939e-16,
+      "max_column_sum_residual": 6.661338147750939e-16
+    },
+    "pmns_unitarity_residual": 8.710355439593678e-17
+  },
+  "outputs": {
+    "figure_pdf": "note_outputs\\final\\phase_averaged_resource_landscape.pdf",
+    "figure_png": "note_outputs\\final\\phase_averaged_resource_landscape.png",
+    "json": "note_outputs\\phase_averaged_resource_landscape.json"
+  }
+}

@@ -1,0 +1,376 @@
+\documentclass[aps,prd,reprint,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage{amsmath,amssymb,bm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\usepackage{microtype}
+
+\graphicspath{{note_outputs/final/}{note_outputs/}}
+
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\NO}{\mathrm{NO}}
+\newcommand{\IO}{\mathrm{IO}}
+\newcommand{\Mtwo}{M_2^{(3)}}
+\newcommand{\Gbar}{\overline{\mathcal G}}
+\newcommand{\degr}{^{\circ}}
+
+\begin{document}
+
+\title{A Resource-Optimized CP Target and a Symmetry-Fixed Benchmark from the
+Quantum-Resource Landscape of Vacuum Neutrino Mixing}
+
+\author{NeutrinoMagic Collaboration}
+
+\date{August 26, 2026}
+
+\begin{abstract}
+Vacuum neutrino oscillations define a quantum-resource landscape over the PMNS
+matrix.  We report two CP results constructed without experimental CP input and
+compared with ordering-conditioned fits only afterward.  First, an angle-only
+selector applied to 23 validated local-maximum families of a phase-averaged
+qutrit stabilizer R\'enyi entropy identifies a resource-optimized orbit containing
+$\delta_{\rm CP}=215.959\degr$, $3.959\degr$ from the NO best fit but
+$58.041\degr$ from IO.  Second, this orbit selects $180\degr$ as its nearest
+CP-conserving fixed point.  Reoptimizing the three mixing angles on that slice
+yields a strict restricted maximum only $0.917\degr$ from the optimized branch;
+$180\degr$ lies inside the NO $1\sigma$ interval and outside the IO $3\sigma$
+interval.  A probability-only nonlocal diagnostic supplies a rephasing-robust
+angular cross-check at $1.006\degr$.  Despite the broad current CP uncertainty,
+the first result reveals a striking best-fit coincidence, while the second
+provides an exact symmetry benchmark for future tests.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Neutrino oscillations established that neutrinos have mass and mix, making the
+Pontecorvo--Maki--Nakagawa--Sakata (PMNS) matrix a precision probe of physics
+beyond the minimal Standard Model.  Accelerator measurements by T2K and NOvA,
+reactor measurements by Daya Bay, and atmospheric data constrain its three
+mixing angles and two mass splittings
+\cite{T2K2015,NOvA2022,DayaBay2012}.  The mass ordering and the leptonic
+CP-violating phase remain open.  JUNO, DUNE, and Hyper-Kamiokande will sharpen
+these tests \cite{JUNO2022,DUNE2020,HyperK2018}; the current NuFIT~6.1 global
+analysis prefers normal ordering (NO), while inverted ordering (IO) remains
+allowed and both CP-phase intervals are broad \cite{NuFIT61}.
+
+Oscillation is quantum interference: nondegenerate mass eigenstates propagate
+coherently and are projected onto flavor at detection.  At fixed $L/E$, the
+amplitudes define a unitary map on three flavor levels.  Flavor-mode entanglement, Bell-type
+nonlocality, and discord-like correlations have all been studied in this map
+\cite{Blasone2009,Banerjee2015,Ming2020}.  Those analyses established
+quantum-information observables as probes of oscillation, but did not examine
+the nonstabilizer resource carried by PMNS evolution.
+
+Nonstabilizerness, or magic, measures departure from the stabilizer subtheory.
+The stabilizer R\'enyi entropy (SRE) expresses it through Pauli expectation
+values \cite{Leone2022}, and its qudit extension applies directly to the three
+flavor levels \cite{WangLi2023}.  A recent quantum-field-theory study reported a
+resource extremum close to an independently measured Standard Model mixing
+parameter \cite{LiuLowYin2025}.  Neutrino-QI studies have not asked the related
+held-out-coordinate question: can a rule that does not use one PMNS coordinate
+select a resource extremum whose omitted coordinate agrees with oscillation data?
+
+We report a resource-optimized target and a symmetry-fixed benchmark, neither
+of which uses experimental $\delta_{\rm CP}$ information in its construction.  We first catalogue the local SRE maxima over
+the full four-dimensional PMNS parameter space and rank their symmetry families
+using only the three fitted mixing angles.  Both orderings select the same
+family, and its three-angle distance is actually smaller for IO.  Revealing the
+withheld coordinate only after selection gives $215.959\degr$,
+$3.959\degr$ from the NO best fit but $58.041\degr$ from IO.  We then choose the
+CP-conserving fixed point $180\degr$ nearest that orbit, maximize the entropy on
+this symmetry slice, and only afterward compare with CP data.  The fixed value
+lies inside the NO $1\sigma$ phase interval and outside the IO $3\sigma$
+interval.  Thus the two constructions make distinct post hoc comparisons: the
+optimized target lies near the NO best fit, whereas the fixed benchmark falls
+within the NO $1\sigma$ interval but outside the IO $3\sigma$ interval.  Neither
+comparison defines or updates an ordering likelihood.  A probability-only,
+rephasing-invariant functional provides an angular cross-check.
+Figure~\ref{fig:main-observation} displays the
+two CP tests on the full phase period and the CP-blind selection that precedes
+them.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{phase_averaged_resource_landscape.pdf}
+\caption{Two complementary resource-defined CP constructions, neither using
+experimental CP input.  (a) The
+complete $0$--$360\degr$ phase period.  Circles mark NuFIT best fits, stars the
+nearest member of the selected SRE orbit, and dark (pale) bands the marginal
+one-dimensional $1\sigma$ ($3\sigma$) intervals.  The optimized-phase separations
+are $3.959\degr$ for NO and $58.041\degr$ for IO.  The single dashed line marks
+the same fixed $\delta_{\rm CP}=180\degr$ symmetry slice against both orderings:
+it crosses the NO $1\sigma$ band but lies outside the IO $3\sigma$ band; its
+restricted maximum is $0.917\degr$ from the selected optimized branch in three-angle
+space.  (b) Three-angle distances from the NO and IO best-fit triplets to the 23
+validated strict qutrit-SRE maximum families identified by our scan.  The common
+selected family is marked by stars; $\delta_{\rm CP}$ is excluded.  Its smaller
+IO distance shows that the NO alignment in panel (a) is not inherited from the
+selector.}
+\label{fig:main-observation}
+\end{figure*}
+
+\section{Oscillation map and resource measures}
+
+In the standard PDG convention,
+\begin{equation}
+ |\nu_\alpha\rangle=\sum_iU_{\alpha i}^{*}|\nu_i\rangle,
+ \qquad U=R_{23}U_{13}(\delta_{\rm CP})R_{12},
+ \label{eq:flavor_mass}
+\end{equation}
+where $\Theta=(\theta_{12},\theta_{13},\theta_{23},\delta_{\rm CP})$.
+After removing an overall phase, vacuum propagation is the unitary map
+\begin{equation}
+ S(\bm\phi;\Theta)=U\,\operatorname{diag}
+ (1,e^{-\ii\phi_{21}},e^{-\ii\phi_{31}})U^\dagger .
+ \label{eq:evolution}
+\end{equation}
+Here $\phi_{ij}=\Delta m^2_{ij}L/(2E)$ is the relative propagation phase;
+the overall mass phase has been removed.
+Rather than introduce a chosen energy or baseline cutoff, we average the two
+independent propagation phases with the Haar measure on their torus,
+\begin{equation}
+ \langle F\rangle_\phi=\frac{1}{(2\pi)^2}
+ \int_0^{2\pi}\!\dd\phi_{21}\int_0^{2\pi}\!\dd\phi_{31}\,F.
+ \label{eq:phase_average}
+\end{equation}
+For nondegenerate incommensurate splittings this is the infinite-trajectory
+average of vacuum evolution.  It is independent of the masses, energy, and
+ordering; NO and IO enter only through the external experimental coordinates
+used below.
+
+We identify $(|\nu_e\rangle,|\nu_\mu\rangle,|\nu_\tau\rangle)$ with the
+qutrit computational basis.  With $\omega=e^{2\pi\ii/3}$,
+$X|j\rangle=|j+1\pmod 3\rangle$, $Z|j\rangle=\omega^j|j\rangle$, and
+$\mathcal P_1^{(3)}=\{X^aZ^b\}_{a,b=0}^2$ (including the identity), the
+base-3 second SRE is
+\begin{equation}
+ \Mtwo(|\psi\rangle)=-\log_3\!\left[
+ \frac{1}{3}\sum_{P\in\mathcal P_1^{(3)}}
+ |\langle\psi|P|\psi\rangle|^4\right].
+ \label{eq:sre}
+\end{equation}
+A pure qutrit stabilizer state is a common eigenstate of a maximal commuting
+subgroup of the Weyl-Pauli group.  The 12 such states form the four mutually
+unbiased bases generated by $Z$, $X$, $XZ$, and $XZ^2$.  Multiplying a Weyl
+operator by its conventional third-root phase does not change Eq.~\eqref{eq:sre}.
+Our primary functional averages over this complete input ensemble,
+\begin{equation}
+ \Gbar_2^{(12)}(\Theta)=\left\langle\frac{1}{12}
+ \sum_{s\in\mathrm{STAB}_1^{(3)}}
+ \Mtwo\!\left(S(\bm\phi;\Theta)|s\rangle\right)\right\rangle_\phi .
+ \label{eq:qutrit_objective}
+\end{equation}
+Thus no single stabilizer input is privileged.  The SRE nevertheless refers to
+the chosen flavor Pauli frame: a generic flavor rephasing
+$S\to D_f^\dagger S D_f$ leaves probabilities invariant but is not a qutrit
+Clifford transformation.  Accordingly, $\Gbar_2^{(12)}$ is a fixed-frame
+diagnostic, not a PMNS-invariant observable.
+
+To test the angular structure without flavor rephasing or a singled-out input
+flavor, embed a neutrino initially in flavor $\beta$ into the one-excitation
+sector of three flavor modes,
+\begin{equation}
+ S_{e\beta}|100\rangle+S_{\mu\beta}|010\rangle
+ +S_{\tau\beta}|001\rangle .
+ \label{eq:mode_embedding}
+\end{equation}
+Across the cut $\alpha|\bar\alpha$, its Schmidt weights are
+$p_{\alpha\beta}=|S_{\alpha\beta}|^2$ and $1-p_{\alpha\beta}$.
+The encoded two-qubit nonlocal nonstabilizerness, using the natural logarithm,
+is then \cite{QianWang2025}
+\begin{equation}
+ \mathcal M_{\rm enc}(p)=-\ln\!\left[1+4p(p-1)(1-2p)^2\right].
+ \label{eq:mnl}
+\end{equation}
+We average it over every ordered source--destination pair,
+\begin{equation}
+ \overline{\mathcal M}_{\rm enc}(\Theta)=\frac{1}{9}
+ \sum_{\alpha,\beta}\left\langle
+ \mathcal M_{\rm enc}(|S_{\alpha\beta}|^2)\right\rangle_\phi .
+ \label{eq:mnl_average}
+\end{equation}
+Equation~\eqref{eq:mnl_average} is invariant under flavor rephasing and treats
+all three initial flavors equally.  The one-excitation mode partition and the
+Schmidt-space encoding are part of this diagnostic; it is not an unrestricted
+physical $2\times4$ nonlocality measure.
+
+\section{Calculation, selection, and CP observations}
+
+We catalogue the landscape before comparing it with oscillation data.  The
+search covers
+$(\theta_{12},\theta_{13},\theta_{23},\delta_{\rm CP})\in
+[0,90\degr]^3\times[0,360\degr)$, starting from 256 deterministic Sobol points
+(seed 20260826) and eight boundary or symmetry anchors.  We discover basins on
+a $21^2$ phase grid, identify exact symmetry orbits, cluster repeated solutions,
+and refine their representatives on a $61^2$ grid.  Gradient, Hessian,
+ random-direction, and orbit-residual gates retain 23 interior qutrit-SRE maximum
+ families and five interior encoded-nonlocal maximum orbits.  Their multiplicity
+ reflects the periodic, nonlinear PMNS amplitudes; it is part of the selection
+ problem rather than an ambiguity hidden by one optimizer seed.
+
+Let $\bm\vartheta=(\theta_{12},\theta_{13},\theta_{23})$.  For a qutrit maximum
+family $\mathcal F$ and ordering $O\in\{\NO,\IO\}$, we define the angle-only
+distance
+\begin{equation}
+ d_3^{O}(\mathcal F)=
+ \min_{\bm\vartheta'\in\operatorname{Orb}_3(\mathcal F)}
+ \left\|\bm\vartheta'-\bm\vartheta_{\rm BF}^{O}\right\|_2 ,
+ \label{eq:angle_selector}
+\end{equation}
+where $\operatorname{Orb}_3(\mathcal F)$ is the three-angle projection of the
+exact coordinate-symmetry orbit and $\delta_{\rm CP}$ does not enter.  This is
+an unweighted Euclidean distance in degrees that deterministically ranks the
+catalogue families.
+We use the NuFIT~6.1 triplets
+$(33.76,8.62,43.29)\degr$ for NO and $(33.76,8.65,47.90)\degr$ for IO.  They
+select the same family, $\mathcal F_\star$, with rank $1/23$.  Its distances are
+$d_3^{\NO}=12.378\degr$ and $d_3^{\IO}=8.209\degr$; the next families lie at
+$15.716\degr$ and $15.869\degr$, respectively.  Thus $\mathcal F_\star$ is
+closer to the IO than the NO angle triplet.  It remains rank one for both
+orderings when each residual is scaled by its asymmetric NuFIT $1\sigma$ width
+or by a common symmetric $1\sigma$ scale.  The subsequent NO alignment in
+$\delta_{\rm CP}$ therefore runs opposite to, rather than follows from, the
+coordinates used for selection.
+The first two rows of Table~\ref{tab:selectors} audit this ranking.
+
+We reevaluate the selected representatives on $61^2$, $81^2$, and $101^2$
+phase grids; their coordinates are stable at the displayed precision.  At the
+$101^2$ representatives the gradient norms are below
+$3.1\times10^{-9}$ per degree, all four Hessian eigenvalues are negative, and
+random perturbations on $0.01\degr$--$0.2\degr$ shells lower both functionals.
+The selected qutrit representative is
+$(35.622,12.552,54.878,215.959)\degr$; its nearest nonlocal representative is
+$(35.903,11.984,54.097,180.000)\degr$.
+
+\begin{table}[b]
+\caption{Audit of the angle-only selectors.  Distances are minimized over exact
+symmetry orbits and exclude $\delta_{\rm CP}$.  The first two rows select the
+qutrit family; the last holds that family fixed and selects a nonlocal orbit.
+The selected rows have rank $1/23$, $1/23$, and $1/5$, respectively.}
+\label{tab:selectors}
+\centering
+\begin{tabular}{lccc}
+\toprule
+Selector & Candidates & Selected $d_3$ (deg) & Next $d_3$ (deg)\\
+\midrule
+$\bm\vartheta_{\rm BF}^{\NO}\to\Gbar_2^{(12)}$ & 23 & $12.378$ & $15.716$\\
+$\bm\vartheta_{\rm BF}^{\IO}\to\Gbar_2^{(12)}$ & 23 & $8.209$ & $15.869$\\
+$\mathcal F_\star\to\overline{\mathcal M}_{\rm enc}$ & 5 & $1.006$ & $6.435$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Resource-optimized phase.---} Here ``optimized'' means that
+$\delta_{\rm CP}$ is varied only to maximize the resource functional; it is
+not fitted to oscillation data.
+Complex conjugation maps the qutrit Pauli and
+stabilizer sets into themselves,
+while the torus measure is unchanged by $\bm\phi\to-\bm\phi$.  Hence
+$\Gbar_2^{(12)}(\delta_{\rm CP})=
+\Gbar_2^{(12)}(360\degr-\delta_{\rm CP})$ and
+\begin{equation}
+ \delta_{{\rm CP},\star}\in\{144.041\degr,215.959\degr\}.
+ \label{eq:phase_orbit}
+\end{equation}
+Only after selecting $\mathcal F_\star$ with Eq.~\eqref{eq:angle_selector} do
+we compare this orbit with the NuFIT~6.1 phase best fits, $212\degr$ for NO and
+$274\degr$ for IO \cite{NuFIT61}.  The orbit member nearest the NO best fit is
+$215.959\degr$; using the shortest periodic distance gives
+\begin{equation}
+ d_\delta^{\NO}=3.959\degr,\qquad d_\delta^{\IO}=58.041\degr .
+ \label{eq:phase_distances}
+\end{equation}
+The IO separation is $14.7$ times the NO separation.  Moreover,
+$215.959\degr$ lies inside the NO $1\sigma$ interval $[176,238]\degr$ but
+$33.041\degr$ below the IO $1\sigma$ interval $[249,296]\degr$; it remains
+inside the broader IO $3\sigma$ interval.  This optimized-phase test therefore gives
+a sharp best-fit contrast even though the current allowed intervals remain
+broad.
+
+\emph{Symmetry-fixed benchmark.---} We next restrict the same functional to the
+CP-conserving slice $\delta_{\rm CP}=180\degr$ and maximize over the three
+mixing angles.  Both $0\degr$ and $180\degr$ are fixed points of the conjugation
+symmetry.  We choose $180\degr$ because it is the fixed point nearest the
+selected optimized-phase orbit, with a separation of $35.959\degr$; the
+probability-only selected orbit also contains a representative on this symmetry
+section.  Among the
+multistart endpoints on this slice, the endpoint nearest the three-angle
+projection of $\mathcal F_\star$ is the restricted maximum
+$(35.600,11.770,54.400,180.000)\degr$ with
+$\Gbar_2^{(12)}=0.466857$.  It lies $0.917\degr$ from
+$\operatorname{Orb}_3(\mathcal F_\star)$, has a negative-definite three-dimensional
+Hessian, and passes the random-direction maximum checks.  Its distances to the
+experimental angle triplets are
+$11.694\degr$ (NO) and $7.442\degr$ (IO).  Although its angular projection is
+again closer to IO, the prescribed phase lies inside the NO $1\sigma$ interval
+and $23\degr$ below the lower edge of the IO $3\sigma$ interval.  The ordering
+contrast of this second test therefore resides specifically in the CP
+coordinate.  It complements the optimized-phase best-fit comparison rather than
+duplicating it: this is a maximum of a specified three-dimensional slice, not a
+second estimate of $\delta_{\rm CP}$ from the unconstrained landscape.
+
+The encoded functional supplies a rephasing-robust cross-check of the angular
+structure.
+Holding $\mathcal F_\star$ fixed, we rank all five interior nonlocal maximum
+orbits by their orbit-minimized three-angle distance to it.  The selected orbit
+ranks first at $1.006\degr$; the next is $6.435\degr$ away, as shown in the last
+row of Table~\ref{tab:selectors}.  This pairing uses no CP coordinate.  Because
+Eq.~\eqref{eq:mnl_average} depends only on transition probabilities and averages
+all ordered flavor pairs, it removes both flavor rephasing and the choice of a
+stabilizer input.  Its phase orbit is $0\degr$ and $180\degr$, so it corroborates
+the angular extremum rather than the numerical CP target.  The target
+$215.959\degr$ remains a fixed-flavor-frame SRE statement.
+
+\section{Discussion and conclusion}
+
+The result is nontrivial because the CP agreement is absent from every preceding
+selection step.  A resource-only multistart scan first identifies 23 validated
+strict interior maximum families.  A selector that never reads $\delta_{\rm CP}$ then chooses
+the same family for both orderings; that family is closer to the IO mixing angles.
+Only the withheld coordinate reverses the comparison: $3.959\degr$ from the NO
+best fit versus $58.041\degr$ from IO.  In the symmetry-fixed construction, the
+optimized orbit first selects $180\degr$ as its nearest CP-conserving fixed point;
+the strict restricted maximum then remains only $0.917\degr$ away in three-angle
+space, while the fixed phase lies inside NO $1\sigma$ and outside IO $3\sigma$.
+Finally, a probability-only functional returns an angular neighbor
+$1.006\degr$ from the selected qutrit branch after removing flavor rephasing
+and the stabilizer-input choice.
+
+The broad current CP intervals make the optimized target and fixed benchmark
+complementary rather than redundant.  The optimized extremum supplies a point
+target near the NO best fit; the fixed slice supplies an exact symmetry test
+with a stronger interval contrast.  They are not independent predictions: both
+derive from the same resource landscape, but they test distinct CP statements.
+At the coordinate level, both align with the
+CP profile conditional on the presently preferred NO solution and contrast the
+IO-conditioned profile; neither comparison defines or updates an ordering
+likelihood.  Their test is direct: future convergence near the selected orbit
+or the CP-conserving region strengthens the alignment, whereas
+convergence away from both removes it.  DUNE and Hyper-Kamiokande can therefore
+test coordinates specified by the resource landscape rather than fitted by it.
+The phase-Haar prescription keeps these targets independent of a selected
+energy, baseline, or mass splitting.
+
+The calculation establishes a resource-optimized CP target and a complementary
+symmetry-fixed benchmark without assuming their dynamical origin.  Explaining
+why the PMNS matrix should approach this resource branch is now a concrete
+theoretical question.  One orbit member lies within the current NO $1\sigma$
+interval and near its best fit, the $180\degr$ symmetry slice gives a separate
+fixed-phase test, and the probability-only construction
+reproduces the selected angular neighborhood.  Together they turn the observed
+coincidence into a falsifiable target for oscillation data and microscopic
+models.
+
+\begin{acknowledgments}
+We thank Yin Zhewei, Li Cihang, and Zhu Mingdi for discussions.
+\end{acknowledgments}
+
+\bibliographystyle{apsrev4-2}
+\bibliography{prd_observation}
+
+\end{document}

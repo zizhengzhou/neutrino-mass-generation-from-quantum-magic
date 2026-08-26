@@ -6,6 +6,14 @@ This note records the experimental parameter values used only as visual referenc
 
 The preferred reference for the present figures is the NuFIT 6.1 analysis including the tabulated atmospheric-neutrino contributions from Super-Kamiokande and IceCube 2024. This is the lower section of the official parameter table. Normal ordering (NO) and inverted ordering (IO) are quoted relative to their respective local minima.
 
+NuFIT labels the atmospheric splitting as $\Delta m^2_{3\ell}$: it is
+$\Delta m^2_{31}$ for NO and $\Delta m^2_{32}$ for IO.  The adopted best fits
+are $\Delta m^2_{21}=7.537\times10^{-5}\,\mathrm{eV}^2$,
+$\Delta m^2_{3\ell}=+2.511\times10^{-3}\,\mathrm{eV}^2$ (NO), and
+$\Delta m^2_{3\ell}=-2.483\times10^{-3}\,\mathrm{eV}^2$ (IO).  The
+propagation code uses $\Delta m^2_{31}$ and therefore converts the IO value
+to $\Delta m^2_{32}+\Delta m^2_{21}=-2.40763\times10^{-3}\,\mathrm{eV}^2$.
+
 ## Adopted Four-Parameter Reference
 
 All angular quantities are in degrees. The notation $x^{+a}_{-b}$ denotes the reported best fit and one-standard-deviation excursions. The last column is the marginal one-dimensional $3\sigma$ interval.

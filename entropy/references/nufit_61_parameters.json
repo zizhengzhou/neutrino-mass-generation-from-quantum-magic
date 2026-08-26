@@ -1,0 +1,30 @@
+{
+  "release": "NuFIT 6.1",
+  "retrieved": "2026-07-22",
+  "dataset": "IC24 with SK atmospheric data",
+  "source": "http://www.nu-fit.org/?q=node/309",
+  "parameter_table": "http://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+  "units": {
+    "angles": "deg",
+    "mass_splittings": "eV^2"
+  },
+  "dm21": 7.537e-5,
+  "mass_splitting_convention": "NuFIT reports dm3ell = dm31 for NO and dm32 for IO; propagation code converts IO to dm31 = dm32 + dm21.",
+  "orderings": {
+    "NO": {
+      "dm3ell": 2.511e-3,
+      "dm3ell_3sigma": [2.450e-3, 2.576e-3],
+      "best_fit": [33.76, 8.62, 43.29, 212.0],
+      "one_sigma": [[33.35, 34.18], [8.51, 8.73], [42.50, 44.25], [176.0, 238.0]],
+      "three_sigma": [[32.54, 35.03], [8.26, 8.95], [41.27, 49.86], [125.0, 365.0]]
+    },
+    "IO": {
+      "dm3ell": -2.483e-3,
+      "dm3ell_3sigma": [-2.547e-3, -2.421e-3],
+      "best_fit": [33.76, 8.65, 47.90, 274.0],
+      "one_sigma": [[33.35, 34.18], [8.54, 8.76], [46.98, 48.63], [249.0, 296.0]],
+      "three_sigma": [[32.54, 35.03], [8.32, 8.99], [41.51, 49.83], [203.0, 335.0]]
+    }
+  },
+  "box_interpretation": "Cartesian products of marginal one-dimensional intervals; not correlated confidence contours"
+}

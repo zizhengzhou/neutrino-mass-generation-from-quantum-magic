@@ -15,10 +15,31 @@ import numpy as np
 from scipy.optimize import differential_evolution, minimize
 
 
-DM21 = 7.42e-5
+INPUTS_PATH = Path(__file__).with_name("references") / "nufit_61_parameters.json"
+NUFIT_INPUTS = json.loads(INPUTS_PATH.read_text(encoding="utf-8"))
+DM21 = float(NUFIT_INPUTS["dm21"])
+HALF_PHASE_COEFFICIENT = 1.2669325
 ORDERINGS = {
-    "NO": {"dm31": 2.515e-3, "delta_deg": 197.0, "exp_deg": np.array([33.41, 8.58, 49.1])},
-    "IO": {"dm31": -2.49e-3, "delta_deg": 286.0, "exp_deg": np.array([33.41, 8.58, 49.1])},
+    ordering: {
+        # NuFIT uses dm3ell = dm31 for NO and dm32 for IO.  The evolution
+        # operator below is written with dm31, so convert the IO input once.
+        "dm3ell": float(values["dm3ell"]),
+        "dm31": float(values["dm3ell"] if ordering == "NO" else values["dm3ell"] + DM21),
+        "dm3ell_3sigma": np.asarray(values["dm3ell_3sigma"], dtype=float),
+        "delta_deg": float(values["best_fit"][3]),
+        "exp_deg": np.asarray(values["best_fit"][:3], dtype=float),
+        "best_fit": np.asarray(values["best_fit"], dtype=float),
+        "one_sigma": np.asarray(values["one_sigma"], dtype=float),
+        "three_sigma": np.asarray(values["three_sigma"], dtype=float),
+    }
+    for ordering, values in NUFIT_INPUTS["orderings"].items()
+}
+
+LOCAL_OPTIMIZER_OPTIONS = {
+    "maxiter": 900,
+    "ftol": 1e-14,
+    "gtol": 2e-9,
+    "maxls": 50,
 }
 
 
@@ -72,14 +93,24 @@ class MagicAverage:
         steps: int = 2401,
         energy_gev: float = 1.0,
         amplitude_phase_factor: float = 2.0,
+        dm31_override: float | None = None,
     ) -> None:
         data = ORDERINGS[ordering]
         self.delta_deg = data["delta_deg"]
         grid = np.linspace(0.0, lmax_km, steps)
-        coeff = amplitude_phase_factor * 1.267 / energy_gev
+        dm31 = data["dm31"] if dm31_override is None else float(dm31_override)
+        coeff = amplitude_phase_factor * HALF_PHASE_COEFFICIENT / energy_gev
         self.phases = np.exp(
-            -1j * coeff * np.array([0.0, DM21, data["dm31"]])[:, None] * grid[None, :]
+            -1j * coeff * np.array([0.0, DM21, dm31])[:, None] * grid[None, :]
         )
+        self.settings = {
+            "lmax_km": lmax_km,
+            "steps": steps,
+            "energy_gev": energy_gev,
+            "amplitude_phase_factor": amplitude_phase_factor,
+            "half_phase_coefficient": HALF_PHASE_COEFFICIENT,
+            "dm31_eV2": dm31,
+        }
 
     def values(self, theta_deg: np.ndarray) -> np.ndarray:
         u = pmns(np.deg2rad(theta_deg), self.delta_deg)
@@ -132,8 +163,22 @@ def run(ordering: str, output_dir: Path, global_search: bool) -> dict:
     grad, hessian = finite_derivatives(calc, exp)
     eigvals = np.linalg.eigvalsh(hessian)
     bounds = [(0.0, 45.0), (0.0, 90.0), (0.0, 90.0)]
-    local_min = minimize(calc, exp, method="L-BFGS-B", bounds=bounds)
-    local_max = minimize(lambda x: -calc(x), exp, method="L-BFGS-B", bounds=bounds)
+    local_min = minimize(
+        calc,
+        exp,
+        method="L-BFGS-B",
+        bounds=bounds,
+        options=LOCAL_OPTIMIZER_OPTIONS,
+    )
+    local_max = minimize(
+        lambda x: -calc(x),
+        exp,
+        method="L-BFGS-B",
+        bounds=bounds,
+        options=LOCAL_OPTIMIZER_OPTIONS,
+    )
+    max_gradient, max_hessian = finite_derivatives(calc, local_max.x)
+    max_hessian_eigenvalues = np.linalg.eigvalsh(max_hessian)
 
     broad_results = None
     if global_search:
@@ -148,8 +193,26 @@ def run(ordering: str, output_dir: Path, global_search: bool) -> dict:
         ])
         minima = [gmin, local_min]
         maxima = [gmax, local_max]
-        minima.extend(minimize(calc, x, method="L-BFGS-B", bounds=bounds) for x in starts)
-        maxima.extend(minimize(lambda z: -calc(z), x, method="L-BFGS-B", bounds=bounds) for x in starts)
+        minima.extend(
+            minimize(
+                calc,
+                x,
+                method="L-BFGS-B",
+                bounds=bounds,
+                options=LOCAL_OPTIMIZER_OPTIONS,
+            )
+            for x in starts
+        )
+        maxima.extend(
+            minimize(
+                lambda z: -calc(z),
+                x,
+                method="L-BFGS-B",
+                bounds=bounds,
+                options=LOCAL_OPTIMIZER_OPTIONS,
+            )
+            for x in starts
+        )
         best_min = min(minima, key=lambda result: result.fun)
         best_max = min(maxima, key=lambda result: result.fun)
         broad_results = {
@@ -194,6 +257,17 @@ def run(ordering: str, output_dir: Path, global_search: bool) -> dict:
     result = {
         "ordering": ordering,
         "experimental_angles_deg": exp.tolist(),
+        "mass_splitting_input": {
+            "dm21_eV2": DM21,
+            "dm3ell_eV2": ORDERINGS[ordering]["dm3ell"],
+            "dm31_for_propagation_eV2": ORDERINGS[ordering]["dm31"],
+            "dm3ell_convention": "dm31 for NO; dm32 for IO",
+        },
+        "settings": calc.settings,
+        "local_optimizer": {
+            "method": "L-BFGS-B",
+            **LOCAL_OPTIMIZER_OPTIONS,
+        },
         "experimental_magic": calc(exp),
         "stabilizer_zero_check": stabilizer_magic,
         "gradient_per_degree": grad.tolist(),
@@ -201,7 +275,13 @@ def run(ordering: str, output_dir: Path, global_search: bool) -> dict:
         "hessian_eigenvalues": eigvals.tolist(),
         "is_stationary_at_tolerance_1e-5_per_degree": bool(np.max(np.abs(grad)) < 1e-5),
         "local_min_from_experiment": {"angles_deg": local_min.x.tolist(), "magic": float(local_min.fun)},
-        "local_max_from_experiment": {"angles_deg": local_max.x.tolist(), "magic": float(-local_max.fun)},
+        "local_max_from_experiment": {
+            "angles_deg": local_max.x.tolist(),
+            "magic": float(-local_max.fun),
+            "gradient_per_degree": max_gradient.tolist(),
+            "gradient_norm_per_degree": float(np.linalg.norm(max_gradient)),
+            "hessian_eigenvalues_per_degree2": max_hessian_eigenvalues.tolist(),
+        },
         "profiles": profiles,
         "convergence": convergence,
         "broad_search": broad_results,

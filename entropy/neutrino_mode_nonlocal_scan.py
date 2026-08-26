@@ -1,8 +1,10 @@
-"""Four-parameter scan of rephasing-invariant flavor-mode non-local magic.
+"""Four-parameter scan of an encoded, rephasing-invariant mode diagnostic.
 
 The single-neutrino qutrit is embedded in the one-excitation sector of three
-flavor modes.  For each flavor cut, the Schmidt weight is the oscillation
-probability p, so the Qian-Wang two-qubit pure-state formula depends only on p.
+flavor modes.  Each single-mode cut is 2 x 4, so we explicitly restrict the
+complement to the two-dimensional Schmidt support and use an encoded qubit.
+The resulting diagnostic is the Qian-Wang two-qubit pure-state expression
+evaluated on that encoded 2 x 2 state; it is not the unrestricted 2 x 4 NN.
 """
 
 from __future__ import annotations
@@ -15,11 +17,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.optimize import differential_evolution, minimize
 
-from neutrino_magic_check import DM21, ORDERINGS, pmns
+from neutrino_magic_check import DM21, HALF_PHASE_COEFFICIENT, ORDERINGS, pmns
 
 
 def nonlocal_magic_from_probability(probability: np.ndarray) -> np.ndarray:
-    """Qian-Wang non-local SRE for Schmidt weights (p, 1-p)."""
+    """Encoded two-level mode diagnostic for Schmidt weights (p, 1-p)."""
     p = np.clip(probability, 0.0, 1.0)
     denominator = 1.0 + 4.0 * p * (p - 1.0) * (1.0 - 2.0 * p) ** 2
     return -np.log(np.clip(denominator, 1e-15, None))
@@ -32,17 +34,34 @@ class ModeNonlocalMagic:
         lmax_km: float = 200_000.0,
         steps: int = 2401,
         energy_gev: float = 1.0,
+        dm31_override: float | None = None,
     ) -> None:
         data = ORDERINGS[ordering]
         grid = np.linspace(0.0, lmax_km, steps)
-        coefficient = 2.0 * 1.267 / energy_gev
-        splittings = np.array([0.0, DM21, data["dm31"]])
+        coefficient = 2.0 * HALF_PHASE_COEFFICIENT / energy_gev
+        dm31 = data["dm31"] if dm31_override is None else float(dm31_override)
+        splittings = np.array([0.0, DM21, dm31])
         self.phases = np.exp(-1j * coefficient * splittings[:, None] * grid[None, :])
+        self.settings = {
+            "lmax_km": lmax_km,
+            "steps": steps,
+            "energy_gev": energy_gev,
+            "half_phase_coefficient": HALF_PHASE_COEFFICIENT,
+            "phase_coefficient": coefficient,
+            "dm31_eV2": dm31,
+        }
 
     def __call__(self, parameters_deg: np.ndarray) -> float:
         theta = np.asarray(parameters_deg[:3], dtype=float)
         delta_deg = float(parameters_deg[3]) % 360.0
         u = pmns(np.deg2rad(theta), delta_deg)
+        return self.from_mixing_matrix(u)
+
+    def from_mixing_matrix(self, u: np.ndarray) -> float:
+        """Evaluate the diagnostic directly on a unitary mixing matrix."""
+        u = np.asarray(u, dtype=complex)
+        if u.shape != (3, 3):
+            raise ValueError("mixing matrix must have shape (3, 3)")
         evolution = np.einsum(
             "ai,il,bi->abl", u, self.phases, u.conj(), optimize=True
         )
@@ -161,6 +180,13 @@ def run(ordering: str, output_dir: Path) -> dict:
 
     result = {
         "ordering": ordering,
+        "mass_splitting_input": {
+            "dm21_eV2": DM21,
+            "dm3ell_eV2": data["dm3ell"],
+            "dm31_for_propagation_eV2": data["dm31"],
+            "dm3ell_convention": "dm31 for NO; dm32 for IO",
+        },
+        "settings": calc.settings,
         "parameter_order": ["theta12_deg", "theta13_deg", "theta23_deg", "delta_cp_deg"],
         "experimental_point": experimental.tolist(),
         "experimental_value": calc(experimental),
